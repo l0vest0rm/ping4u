@@ -9,19 +9,19 @@
 | 渠道与详情 | 代表分组 | 模型倍率 |
 | --- | --- | --- |
 | [Top-API](https://ping4u.cc/api-transit/topapi-io) | GPT-Plus畅享 | 0.02× |
-| [猫肥NekoAPI](https://ping4u.cc/api-transit/999555999-com) | tibo舅舅渠道不降智 | 0.045× |
+| [猫肥NekoAPI](https://ping4u.cc/api-transit/999555999-com) | tibo舅舅渠道不降智 | 0.04× |
 | [HubCore](https://ping4u.cc/api-transit/hubcore-cn) | GPT特惠 | 0.05× |
-| [RelayCore](https://ping4u.cc/api-transit/relaycore-cn) | GPT &#124; 福利 | 0.05× |
+| [RelayCore](https://ping4u.cc/api-transit/relaycore-cn) | GPT / 福利 | 0.05× |
 | [悠米AI中转](https://ping4u.cc/api-transit/umapis-com) | OpenAI - 福利 | 0.05× |
-| [無忧 Ai](https://ping4u.cc/api-transit/wuyouai-online) | GPT特价 | 0.055× |
+| [無忧 Ai](https://ping4u.cc/api-transit/wuyouai-online) | GPT特价 | 0.06× |
 | [codex666ai](https://ping4u.cc/api-transit/codex666ai-com) | plus 特惠 | 0.06× |
 | [皓悦 API](https://ping4u.cc/api-transit/api-1pkapi-com) | 特惠–Codex高并发 | 0.07× |
 | [RTOC AI](https://ping4u.cc/api-transit/ai-rtoc-cc) | 00 GPT(随时拉闸) | 0.08× |
 | [卡拉 Khala](https://ping4u.cc/api-transit/khala-online) | GPT-不降智-限时福利 | 0.08× |
 | [天机阁](https://ping4u.cc/api-transit/yujianwudi-top) | GPT-plus | 0.09× |
-| [CodeKey](https://ping4u.cc/api-transit/codekey-ai) | Codex&#46;稳定渠道&#91;全模不降智&#93; | 0.1× |
+| [CodeKey](https://ping4u.cc/api-transit/codekey-ai) | Codex.稳定渠道&#91;全模不降智&#93; | 0.1× |
 | [合聚API](https://ping4u.cc/api-transit/hejuapi-com) | GPT K12 | 0.1× |
-| [艾派API](https://ping4u.cc/api-transit/apaiai-com) | 【D/009】大肥鱼MAX1017 缓存高 | 0.1125× |
+| [艾派API](https://ping4u.cc/api-transit/apaiai-com) | 【D/009】大肥鱼MAX1017 缓存高 | 0.11× |
 | [Sub Callai One](https://ping4u.cc/api-transit/sub-callai-one) | gpt-pro 不降智 | 0.12× |
 | [鑫旺Neko API](https://ping4u.cc/api-transit/790053500-com) | gpt-pro-稳定分组《全模不降质》 | 0.13× |
 | [远桥云 API](https://ping4u.cc/api-transit/yuanqiaoyun-com) | gpt pro | 0.13× |
@@ -29,7 +29,7 @@
 | [GPTZZZ](https://ping4u.cc/api-transit/gptzzz-ai) | 不降智分组 | 0.15× |
 | [NC API](https://ping4u.cc/api-transit/ncncapi-top) | GPT-Plus-特价 | 0.15× |
 | [OneHop](https://ping4u.cc/api-transit/onehop-ai) | Official | 0.15× |
-| [TokenFree](https://ping4u.cc/api-transit/tokenfree-dev) | 015&#95;GPT Ultra | 0.15× |
+| [TokenFree](https://ping4u.cc/api-transit/tokenfree-dev) | 015_GPT Ultra | 0.15× |
 | [悟空api](https://ping4u.cc/api-transit/wukong-support) | gpt-plus | 0.15× |
 | [星链AI](https://ping4u.cc/api-transit/aixlau-me) | Codex 高速专线 | 0.18× |
 | [DragonAPI](https://ping4u.cc/api-transit/newapi-dragon3api-com) | gpt-pro | 0.18× |
@@ -39,17 +39,17 @@
 | [XINGYI API](https://ping4u.cc/api-transit/xingyi888-com) | ChatGPT-Pro【企业】 | 0.2× |
 | [去哪API](https://ping4u.cc/api-transit/qunaapi-com) | A08-OpenAI-满血直连 | 0.22× |
 | [tokenshop](https://ping4u.cc/api-transit/tokenshop-homes) | 【不弱智免费8倍速uf… | 0.25× |
-| [APINode](https://ping4u.cc/api-transit/apinode-ltd) | 0&#46;28x &#124; Pro 稳定组 | 0.28× |
+| [APINode](https://ping4u.cc/api-transit/apinode-ltd) | 0.28x / Pro 稳定组 | 0.28× |
 | [Zivv](https://ping4u.cc/api-transit/zivv-pro) | Codex Pro | 0.28× |
 | [AL-API](https://ping4u.cc/api-transit/aliuapi-top) | NL - GPT - 不降智版 | 0.3× |
 | [AllTokens](https://ping4u.cc/api-transit/alltokens-cc) | GPT(官Key) | 0.3× |
 | [WAWA ZZ API](https://ping4u.cc/api-transit/wawazz-xyz) | gpt-官key | 0.35× |
-| [Toship](https://ping4u.cc/api-transit/sub-toship-org) | GPT-PLUS | 0.375× |
+| [Toship](https://ping4u.cc/api-transit/sub-toship-org) | GPT-PLUS | 0.38× |
 | [packycode](https://ping4u.cc/api-transit/packyapi-com) | codex | 0.5× |
 | [Codebot](https://ping4u.cc/api-transit/codebot-one) | gpt-image生图1x | 1× |
 | [BMCCA](https://ping4u.cc/api-transit/cca-maya-today) | GPT-pro纯血（禁止生图） | 1.5× |
 | [MFAPI](https://ping4u.cc/api-transit/mfttai-com) | GPT | 1.5× |
-| [无限星河 Infistar](https://ping4u.cc/api-transit/infistar-ai) | Azure-P | 2.236665× |
+| [无限星河 Infistar](https://ping4u.cc/api-transit/infistar-ai) | Azure-P | 2.24× |
 | [Sidrune AI](https://ping4u.cc/api-transit/cn-sidrune-ai) | GPT-Azure | 2.5× |
 
 [查看 ChatGPT 实时比价](https://ping4u.cc/api-transit?family=gpt)

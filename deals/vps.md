@@ -9,9 +9,9 @@
 | 丽萨主机、LisaHost、荫云、Yinyun | 要哔哩哔哩把 IP 定位在台湾，看的是 IP 本身是不是台湾原生，不是套餐名字里写了台湾。NAT 可以，但共享 IP 也得是台湾… | [查看原帖](https://ping4u.cc/deals/x-2132015413789888721) |
 | 搬瓦工 | 长期托管海外项目最怕小商家动不动失联或丢数据，想换机房还得自己重新买机、手动迁库折腾半天。 | [查看原帖](https://ping4u.cc/deals/x-2132015163763007778) |
 | PanstarCloud | PanstarCloud JPS Mini | [查看原帖](https://ping4u.cc/deals/x-2132003428897566941) |
-| 丽萨主机、LisaHost | 丽萨主机 LisaHost 美国家庭宽带住宅 IP VDS ！🇺🇸 | [查看原帖](https://ping4u.cc/deals/x-2131985228239683890) |
+| 丽萨主机、LisaHost | 丽萨主机 LisaHost 美国家庭宽带住宅 IP VDS ！ | [查看原帖](https://ping4u.cc/deals/x-2131985228239683890) |
 | RAKsmart | 双 ISP DIA：最高 7 折 | [查看原帖](https://ping4u.cc/deals/x-2131983997685448845) |
-| DMIT | &#36;36&#46;90/年拿下 DMIT 香港 4000Mbps(4Gbps) 大端口，流量超额后还保留 50Mbps 不限流量兜底，免初装费。 | [查看原帖](https://ping4u.cc/deals/x-2131969865820897659) |
+| DMIT | $36.90/年拿下 DMIT 香港 4000Mbps(4Gbps) 大端口，流量超额后还保留 50Mbps 不限流量兜底，免初装费。 | [查看原帖](https://ping4u.cc/deals/x-2131969865820897659) |
 | Aurora Cloud | Aurora Cloud Los Angeles | [查看原帖](https://ping4u.cc/deals/x-2131964979624706109) |
 | 搬瓦工 | 想找一台既离国内近、晚高峰三网回程又不掉链子，同时还自带快照备份省去运维焦虑的日本节点，挑来挑去往往要在延迟和线路之间做妥协。 | [查看原帖](https://ping4u.cc/deals/x-2131954764132798538) |
 

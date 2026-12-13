@@ -11,7 +11,7 @@
 | [猫肥NekoAPI](https://ping4u.cc/api-transit/999555999-com) | Grok-free | 0.001× |
 | [RelayCore](https://ping4u.cc/api-transit/relaycore-cn) | grok-极速 | 0.02× |
 | [Top-API](https://ping4u.cc/api-transit/topapi-io) | Grok福利 | 0.02× |
-| [TokenFree](https://ping4u.cc/api-transit/tokenfree-dev) | 011&#95;Grok-Ultra | 0.11× |
+| [TokenFree](https://ping4u.cc/api-transit/tokenfree-dev) | 011_Grok-Ultra | 0.11× |
 | [去哪API](https://ping4u.cc/api-transit/qunaapi-com) | A07-grok正价号池 | 0.12× |
 | [Sub Callai One](https://ping4u.cc/api-transit/sub-callai-one) | grok heavy | 0.13× |
 | [tokenshop](https://ping4u.cc/api-transit/tokenshop-homes) | 【GROK🐶】 | 0.13× |
@@ -25,11 +25,11 @@
 | [AllTokens](https://ping4u.cc/api-transit/alltokens-cc) | Grok | 0.18× |
 | [NC API](https://ping4u.cc/api-transit/ncncapi-top) | grok-heavy | 0.18× |
 | [远桥云 API](https://ping4u.cc/api-transit/yuanqiaoyun-com) | grok | 0.18× |
-| [鑫旺Neko API](https://ping4u.cc/api-transit/790053500-com) | Grok-4&#46;6-Heavy | 0.2× |
+| [鑫旺Neko API](https://ping4u.cc/api-transit/790053500-com) | Grok-4.6-Heavy | 0.2× |
 | [RTOC AI](https://ping4u.cc/api-transit/ai-rtoc-cc) | 11 Grok | 0.2× |
 | [皓悦 API](https://ping4u.cc/api-transit/api-1pkapi-com) | Grok-Ultra高并发 | 0.2× |
 | [Sidrune AI](https://ping4u.cc/api-transit/cn-sidrune-ai) | Grok | 0.2× |
-| [无限星河 Infistar](https://ping4u.cc/api-transit/infistar-ai) | Grok 订阅-A | 0.201356× |
+| [无限星河 Infistar](https://ping4u.cc/api-transit/infistar-ai) | Grok 订阅-A | 0.2× |
 | [艾派API](https://ping4u.cc/api-transit/apaiai-com) | 【G/024】grok | 0.24× |
 | [GPTZZZ](https://ping4u.cc/api-transit/gptzzz-ai) | grok heavy | 0.25× |
 | [卡拉 Khala](https://ping4u.cc/api-transit/khala-online) | Grok稳定组 | 0.25× |

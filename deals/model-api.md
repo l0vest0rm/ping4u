@@ -12,8 +12,8 @@
 | Cohere | Cohere 的免费 Trial API Key 每月最多 1,000 次调用，适合做搜索或 RAG 原型，先看看接入 Embe… | [查看原帖](https://ping4u.cc/deals/x-2131832709722906959) |
 | — | 🆓 PUBG 母公司 KRAFTON 旗下的 Raon-1 mini API 正在限时免费！官方未写截止日，折腾 Agent 的朋友建议先领一把备用。 | [查看原帖](https://ping4u.cc/deals/x-2131608014184481124) |
 | DeepSeek | Free for the taking&#33;&#33;&#33; 🤣🤣 | [查看原帖](https://ping4u.cc/deals/x-2131602647824343515) |
-| 智谱 | 智谱的周末鸡蛋来咯，GLM-5&#46;4 免费送 1 亿 Tokens！ 我已经实测领取成功！🔥 | [查看原帖](https://ping4u.cc/deals/x-2131381197326688591) |
-| 阶跃星辰、TokenPlus | 🔥 阶跃旗舰 Step 5，API 免费，还剩 12 小时！ | [查看原帖](https://ping4u.cc/deals/x-2131378015795830807) |
+| 智谱 | 智谱的周末鸡蛋来咯，GLM-5.4 免费送 1 亿 Tokens！ 我已经实测领取成功！ | [查看原帖](https://ping4u.cc/deals/x-2131381197326688591) |
+| 阶跃星辰、TokenPlus | 阶跃旗舰 Step 5，API 免费，还剩 12 小时！ | [查看原帖](https://ping4u.cc/deals/x-2131378015795830807) |
 
 [查看更多大模型 API原帖](https://ping4u.cc/deals?tag=product%3Allm_api) · [全部分类](README.md)
 

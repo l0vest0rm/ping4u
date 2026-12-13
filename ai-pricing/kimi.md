@@ -8,19 +8,19 @@
 
 | 渠道与详情 | 代表分组 | 模型倍率 |
 | --- | --- | --- |
-| [去哪API](https://ping4u.cc/api-transit/qunaapi-com) | H02-【自营】国模特惠 | 0.048× |
+| [去哪API](https://ping4u.cc/api-transit/qunaapi-com) | H02-【自营】国模特惠 | 0.05× |
 | [Top-API](https://ping4u.cc/api-transit/topapi-io) | 国模 | 0.06× |
 | [鑫旺Neko API](https://ping4u.cc/api-transit/790053500-com) | Kimi【稳定】 | 0.1× |
 | [AL-API](https://ping4u.cc/api-transit/aliuapi-top) | NL - 新国模混池 | 0.1× |
 | [codex666ai](https://ping4u.cc/api-transit/codex666ai-com) | 国模分组1 | 0.1× |
-| [OneHop](https://ping4u.cc/api-transit/onehop-ai) | Official | 0.105× |
+| [OneHop](https://ping4u.cc/api-transit/onehop-ai) | Official | 0.1× |
 | [WC AI](https://ping4u.cc/api-transit/wcapis-com) | 【KIMI组】 | 0.12× |
 | [DragonAPI](https://ping4u.cc/api-transit/newapi-dragon3api-com) | 国模 | 0.15× |
 | [AllTokens](https://ping4u.cc/api-transit/alltokens-cc) | Kimi | 0.2× |
 | [皓悦 API](https://ping4u.cc/api-transit/api-1pkapi-com) | 国模-稳定 | 0.2× |
 | [無忧 Ai](https://ping4u.cc/api-transit/wuyouai-online) | kimi | 0.3× |
 | [tokenshop](https://ping4u.cc/api-transit/tokenshop-homes) | 【Kimi】 | 0.33× |
-| [TokenFree](https://ping4u.cc/api-transit/tokenfree-dev) | 007&#95;国模全模型 | 0.455× |
+| [TokenFree](https://ping4u.cc/api-transit/tokenfree-dev) | 007_国模全模型 | 0.46× |
 | [MFAPI](https://ping4u.cc/api-transit/mfttai-com) | Kimi | 0.5× |
 | [WAWA ZZ API](https://ping4u.cc/api-transit/wawazz-xyz) | Kimi | 0.5× |
 | [悟空api](https://ping4u.cc/api-transit/wukong-support) | 国模-官key | 0.5× |
@@ -29,11 +29,11 @@
 | [猫肥NekoAPI](https://ping4u.cc/api-transit/999555999-com) | Kimi | 0.65× |
 | [天机阁](https://ping4u.cc/api-transit/yujianwudi-top) | China-国模 | 0.65× |
 | [远桥云 API](https://ping4u.cc/api-transit/yuanqiaoyun-com) | kimi | 0.8× |
-| [CodeKey](https://ping4u.cc/api-transit/codekey-ai) | Kimi&#46;高级渠道 | 0.975× |
+| [CodeKey](https://ping4u.cc/api-transit/codekey-ai) | Kimi.高级渠道 | 0.97× |
 | [无限星河 Infistar](https://ping4u.cc/api-transit/infistar-ai) | 官方 API 转接-N | 1× |
 | [HubCore](https://ping4u.cc/api-transit/hubcore-cn) | Kimi | 1.3× |
-| [RelayCore](https://ping4u.cc/api-transit/relaycore-cn) | Kimi | 1.625× |
-| [艾派API](https://ping4u.cc/api-transit/apaiai-com) | &#91;K/050&#93; 官key&#124; KIMI | 3.25× |
+| [RelayCore](https://ping4u.cc/api-transit/relaycore-cn) | Kimi | 1.63× |
+| [艾派API](https://ping4u.cc/api-transit/apaiai-com) | &#91;K/050&#93; 官key / KIMI | 3.25× |
 | [packycode](https://ping4u.cc/api-transit/packyapi-com) | kimi-sale | 3.25× |
 
 [查看 Kimi 实时比价](https://ping4u.cc/api-transit?family=kimi)

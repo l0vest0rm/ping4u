@@ -13,11 +13,11 @@
 | [tokenshop](https://ping4u.cc/api-transit/tokenshop-homes) | 【国模】 | 0.42× |
 | [DragonAPI](https://ping4u.cc/api-transit/newapi-dragon3api-com) | 国模-原厂 | 0.45× |
 | [去哪API](https://ping4u.cc/api-transit/qunaapi-com) | H02-国产模型 | 0.72× |
-| [AL-API](https://ping4u.cc/api-transit/aliuapi-top) | NL - 新国模混池 | 0.733333× |
+| [AL-API](https://ping4u.cc/api-transit/aliuapi-top) | NL - 新国模混池 | 0.73× |
 | [RelayCore](https://ping4u.cc/api-transit/relaycore-cn) | 国模-特惠 | 0.84× |
 | [Zivv](https://ping4u.cc/api-transit/zivv-pro) | Bailian Qwen | 1× |
 | [皓悦 API](https://ping4u.cc/api-transit/api-1pkapi-com) | 国模-稳定 | 1.2× |
-| [远桥云 API](https://ping4u.cc/api-transit/yuanqiaoyun-com) | DeepSeek | 2.666667× |
+| [远桥云 API](https://ping4u.cc/api-transit/yuanqiaoyun-com) | DeepSeek | 2.67× |
 | [Sidrune AI](https://ping4u.cc/api-transit/cn-sidrune-ai) | Qwen | 3× |
 | [packycode](https://ping4u.cc/api-transit/packyapi-com) | bailian | 3× |
 | [天机阁](https://ping4u.cc/api-transit/yujianwudi-top) | China-max | 3.5× |

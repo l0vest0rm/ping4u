@@ -7,13 +7,13 @@
 | 品牌标签 | 原帖标题 | 来源 |
 | --- | --- | --- |
 | Gemini、Google AI Pro、阿里云、DreamTo AI | 12月13日 AI 羊毛汇总｜Gemini 企业版 5 席免费 1 个月、Google 订阅每月再送最高 100 刀，建议先收藏 | [查看原帖](https://ping4u.cc/deals/x-2131989171430412319) |
-| GPT-6&#46;3 Astra、Claude | Tibo 放出 500 个 Pro 100 首月免费码，私信就能领去试 GPT-6&#46;3 Astra。 | [查看原帖](https://ping4u.cc/deals/x-2131987125142753600) |
-| ChatGPT | 想免费用一个月 GPT-6&#46;3 Astra？现在发条私信就有机会 | [查看原帖](https://ping4u.cc/deals/x-2131986252442583459) |
-| ChatGPT、Bybit | 目前低成本用上 GPT-6&#46;3 Astra 的路子，0 元直接开 5 个 ChatGPT Business 席位 | [查看原帖](https://ping4u.cc/deals/x-2131888778059055147) |
-| ChatGPT、Gemini、Google AI Pro、阿里云 | 12 月 12 日 AI 羊毛日报｜6&#46;3三倍额度缩水，Gemini限免30天 | [查看原帖](https://ping4u.cc/deals/x-2131751436694536463) |
-| ChatGPT | A new way to get free GPT-6&#46;3 Astra access, with a daily quota o… | [查看原帖](https://ping4u.cc/deals/x-2131744483826172347) |
-| ChatGPT | 这绝对是用上 GPT-6&#46;3 Astra 最爽的办法！ | [查看原帖](https://ping4u.cc/deals/x-2131736739811123519) |
-| Google、Google AI Pro、Gemini | Google 全家桶白嫖大合集来了！免费领一年 Gemini、300 美元云服务器、每月 100 刀额度……你漏了多少？ 🔥 | [查看原帖](https://ping4u.cc/deals/x-2131683795380388050) |
+| GPT-6&#46;3 Astra、Claude | Tibo 放出 500 个 Pro 100 首月免费码，私信就能领去试 GPT-6.3 Astra。 | [查看原帖](https://ping4u.cc/deals/x-2131987125142753600) |
+| ChatGPT | 想免费用一个月 GPT-6.3 Astra？现在发条私信就有机会 | [查看原帖](https://ping4u.cc/deals/x-2131986252442583459) |
+| ChatGPT、Bybit | 目前低成本用上 GPT-6.3 Astra 的路子，0 元直接开 5 个 ChatGPT Business 席位 | [查看原帖](https://ping4u.cc/deals/x-2131888778059055147) |
+| ChatGPT、Gemini、Google AI Pro、阿里云 | 12 月 12 日 AI 羊毛日报｜6.3三倍额度缩水，Gemini限免30天 | [查看原帖](https://ping4u.cc/deals/x-2131751436694536463) |
+| ChatGPT | A new way to get free GPT-6.3 Astra access, with a daily quota o… | [查看原帖](https://ping4u.cc/deals/x-2131744483826172347) |
+| ChatGPT | 这绝对是用上 GPT-6.3 Astra 最爽的办法！ | [查看原帖](https://ping4u.cc/deals/x-2131736739811123519) |
+| Google、Google AI Pro、Gemini | Google 全家桶白嫖大合集来了！免费领一年 Gemini、300 美元云服务器、每月 100 刀额度……你漏了多少？ | [查看原帖](https://ping4u.cc/deals/x-2131683795380388050) |
 
 [查看更多AI 订阅原帖](https://ping4u.cc/deals?tag=product%3Allm_subscription) · [全部分类](README.md)
 

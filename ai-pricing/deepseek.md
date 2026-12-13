@@ -8,21 +8,21 @@
 
 | 渠道与详情 | 代表分组 | 模型倍率 |
 | --- | --- | --- |
-| [鑫旺Neko API](https://ping4u.cc/api-transit/790053500-com) | Deepseek《常规》 | 0.055× |
+| [鑫旺Neko API](https://ping4u.cc/api-transit/790053500-com) | Deepseek《常规》 | 0.06× |
 | [去哪API](https://ping4u.cc/api-transit/qunaapi-com) | H02-【自营】国模特惠 | 0.07× |
-| [TokenFree](https://ping4u.cc/api-transit/tokenfree-dev) | 007&#95;国模全模型 | 0.07× |
-| [无限星河 Infistar](https://ping4u.cc/api-transit/infistar-ai) | 多渠道混合-IA | 0.097727× |
+| [TokenFree](https://ping4u.cc/api-transit/tokenfree-dev) | 007_国模全模型 | 0.07× |
+| [无限星河 Infistar](https://ping4u.cc/api-transit/infistar-ai) | 多渠道混合-IA | 0.1× |
 | [AL-API](https://ping4u.cc/api-transit/aliuapi-top) | NL - 新国模混池 | 0.1× |
 | [贝贝](https://ping4u.cc/api-transit/bb-api-com) | 【D/010】大肥鱼MAX 缓存高 | 0.1× |
 | [Codebot](https://ping4u.cc/api-transit/codebot-one) | 国模正常缓存 | 0.1× |
 | [艾派API](https://ping4u.cc/api-transit/apaiai-com) | 【D015】满血deepseek | 0.15× |
-| [Top-API](https://ping4u.cc/api-transit/topapi-io) | 国模 | 0.171429× |
+| [Top-API](https://ping4u.cc/api-transit/topapi-io) | 国模 | 0.17× |
 | [皓悦 API](https://ping4u.cc/api-transit/api-1pkapi-com) | 国模-稳定 | 0.2× |
 | [HubCore](https://ping4u.cc/api-transit/hubcore-cn) | DeepSeek | 0.2× |
 | [灵绘 AI](https://ping4u.cc/api-transit/linghui-ai-com) | 国模 | 0.2× |
 | [無忧 Ai](https://ping4u.cc/api-transit/wuyouai-online) | Deepseek-稳定 | 0.2× |
 | [猫肥NekoAPI](https://ping4u.cc/api-transit/999555999-com) | Deepseek(官key)有谷峰价 | 0.25× |
-| [卡拉 Khala](https://ping4u.cc/api-transit/khala-online) | deepseek-v4&#46;1-flash | 0.25× |
+| [卡拉 Khala](https://ping4u.cc/api-transit/khala-online) | deepseek-v4.1-flash | 0.25× |
 | [XINGYI API](https://ping4u.cc/api-transit/xingyi888-com) | DeepSeek &#91;官key&#93; | 0.25× |
 | [MFAPI](https://ping4u.cc/api-transit/mfttai-com) | DP | 0.3× |
 | [tokenshop](https://ping4u.cc/api-transit/tokenshop-homes) | 【DeepSeek】 | 0.33× |
@@ -42,7 +42,7 @@
 | [Zivv](https://ping4u.cc/api-transit/zivv-pro) | Bailian DeepSeek | 1.1× |
 | [packycode](https://ping4u.cc/api-transit/packyapi-com) | deepseek-officially | 1.5× |
 | [合聚API](https://ping4u.cc/api-transit/hejuapi-com) | DeepSeek | 2.25× |
-| [AllTokens](https://ping4u.cc/api-transit/alltokens-cc) | DeepSeek(官key) | 3.333333× |
+| [AllTokens](https://ping4u.cc/api-transit/alltokens-cc) | DeepSeek(官key) | 3.33× |
 | [RTOC AI](https://ping4u.cc/api-transit/ai-rtoc-cc) | 09 Deepseek | 8× |
 
 [查看 DeepSeek 实时比价](https://ping4u.cc/api-transit?family=deepseek)

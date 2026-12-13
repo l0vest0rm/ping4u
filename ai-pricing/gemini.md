@@ -9,7 +9,7 @@
 | 渠道与详情 | 代表分组 | 模型倍率 |
 | --- | --- | --- |
 | [Top-API](https://ping4u.cc/api-transit/topapi-io) | Gemini满血 | 0.1× |
-| [CodeKey](https://ping4u.cc/api-transit/codekey-ai) | Gemini&#46;特惠渠道 | 0.15× |
+| [CodeKey](https://ping4u.cc/api-transit/codekey-ai) | Gemini.特惠渠道 | 0.15× |
 | [AllTokens](https://ping4u.cc/api-transit/alltokens-cc) | Gemini | 0.25× |
 | [鑫旺Neko API](https://ping4u.cc/api-transit/790053500-com) | Gemini-支持Gemini4 | 0.3× |
 | [WC AI](https://ping4u.cc/api-transit/wcapis-com) | 【Gemini】 | 0.3× |
@@ -19,7 +19,7 @@
 | [HubCore](https://ping4u.cc/api-transit/hubcore-cn) | Gemini4 | 0.38× |
 | [远桥云 API](https://ping4u.cc/api-transit/yuanqiaoyun-com) | Gemini | 0.4× |
 | [無忧 Ai](https://ping4u.cc/api-transit/wuyouai-online) | gemini-plus | 0.42× |
-| [TokenFree](https://ping4u.cc/api-transit/tokenfree-dev) | 045&#95;Gemini-Ultra | 0.45× |
+| [TokenFree](https://ping4u.cc/api-transit/tokenfree-dev) | 045_Gemini-Ultra | 0.45× |
 | [Sidrune AI](https://ping4u.cc/api-transit/cn-sidrune-ai) | Gemini-逆 | 0.5× |
 | [codex666ai](https://ping4u.cc/api-transit/codex666ai-com) | gemini 特惠 | 0.5× |
 | [MFAPI](https://ping4u.cc/api-transit/mfttai-com) | Gemini | 0.5× |
@@ -36,7 +36,7 @@
 | [天机阁](https://ping4u.cc/api-transit/yujianwudi-top) | Gemini-pro | 1.2× |
 | [XINGYI API](https://ping4u.cc/api-transit/xingyi888-com) | Gemini 官key | 2.2× |
 | [WAWA ZZ API](https://ping4u.cc/api-transit/wawazz-xyz) | Gemini-vertex | 2.5× |
-| [无限星河 Infistar](https://ping4u.cc/api-transit/infistar-ai) | 官方 API 转接-AB | 3.225194× |
+| [无限星河 Infistar](https://ping4u.cc/api-transit/infistar-ai) | 官方 API 转接-AB | 3.23× |
 
 [查看 Gemini 实时比价](https://ping4u.cc/api-transit?family=gemini)
 

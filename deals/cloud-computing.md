@@ -11,9 +11,9 @@
 | RAKsmart | 企业级 CN2：最高 7 折 | [查看原帖](https://ping4u.cc/deals/x-2131984052743999505) |
 | Deepnote | Free for the taking&#33;&#33;&#33; 🤣🤣 | [查看原帖](https://ping4u.cc/deals/x-2131964630063083637) |
 | 阿里云、ACE Music、MOSS、Synthesia | 今晚先说钱，300 块的服务器额度摆这儿了 | [查看原帖](https://ping4u.cc/deals/x-2131728643361812698) |
-| 阿里云 | 居然阿里云香港机能白嫖三个月 🔥 | [查看原帖](https://ping4u.cc/deals/x-2131691211031232882) |
+| 阿里云 | 居然阿里云香港机能白嫖三个月 | [查看原帖](https://ping4u.cc/deals/x-2131691211031232882) |
 | 阿里云 | 阿里云香港服务器能免费白嫖 3 个月，新用户直接领 300 元试用额度，开香港节点够用一整个季度 | [查看原帖](https://ping4u.cc/deals/x-2131608846636605784) |
-| 阿里云 | 免费额度300元地址aliyun&#46;com/activity/ecs/e | [查看原帖](https://ping4u.cc/deals/x-2131608642822832129) |
+| 阿里云 | 免费额度300元地址aliyun.com/activity/ecs/e | [查看原帖](https://ping4u.cc/deals/x-2131608642822832129) |
 
 [查看更多云服务与算力原帖](https://ping4u.cc/deals?tag=product%3Acloud_compute) · [全部分类](README.md)
 
