@@ -22,13 +22,22 @@
 ## 一、AI 订阅与免费算力精选（自动同步）
 
 <!-- AUTO-DEALS-AI:START -->
-> 最后同步：2026-12-13 UTC
+以下为公开社区原帖标题，不代表 Ping4U 已核实优惠或有效期。请打开详情确认领取条件。
 
-| 涉及品牌 | 情报摘要 | 详情与领取条件 |
-|---|---|---|
-| Gemini / Google AI Pro / 阿里云 | Gemini 企业版免费试用、Google 订阅附带月度云额度等每日汇总 | [查看详情](https://ping4u.cc/deals/x-2131989171430412319) |
-| Google / Gemini | Google 生态免费额度与云服务器赠金合集整理 | [查看详情](https://ping4u.cc/deals/x-2131683795380388050) |
-| ChatGPT / Bybit | 低成本试用与开卡返现配套方案整理 | [查看详情](https://ping4u.cc/deals/x-2131888778059055147) |
+| 品牌标签 | 原帖标题 | 来源 |
+| --- | --- | --- |
+| ChatGPT Business、ElevenLabs、AWS、Higgsfield、Notion、Make、Gamma、HubSpot、Google Ads、LinkedIn Ads、OpenAI、Google | 🚨 ChatGPT Business 买一送一又来了！顺手还能申请价值 3588 刀的 ElevenLabs 一年会员，外加 5000 刀 AWS 额度！ | [查看原帖](https://ping4u.cc/deals/x-2134988495110406329) |
+| ChatGPT、Google AI Pro、Manus AI、Microsoft 365、Singtel、Canva、MiniMax | 羡慕哭了！新加坡政府直接发钱送 AI 会员了，而且是 ChatGPT Plus、Google AI Pro、Manus 等 5 选 1，免费白嫖整整半年！ | [查看原帖](https://ping4u.cc/deals/x-2134984390375837970) |
+| ChatGPT Business、HubSpot | &#36;10 用一年 ChatGPT Business？有网友说跑通了，但跟官网写的不一样。 | [查看原帖](https://ping4u.cc/deals/x-2134982535080010041) |
+| ChatGPT Business、ChatGPT、ElevenLabs、AWS、Notion、HubSpot | ChatGPT Business 这次是真买一送一：年付订阅每买 1 个标准席位，就送 1 个免费标准席位，免费席位能用 12 … | [查看原帖](https://ping4u.cc/deals/x-2134958720388112398) |
+| ChatGPT、HubSpot | 🚨 10 刀拿下整整一年的 ChatGPT Team 单席位？！原价 300 刀，算下来一个月不到 1 刀！！！ | [查看原帖](https://ping4u.cc/deals/x-2134955432708087948) |
+| Claude、Hey Momo | 🔥 Muse 迎来竞争对手了？免费体验 Claude Opus 5&#46;5！ | [查看原帖](https://ping4u.cc/deals/x-2134928395809292486) |
+| ChatGPT、Google AI Pro、Manus AI、Microsoft 365、Singtel | 🚨 ChatGPT Plus 一口气白嫖 6 个月！价值 120 美元的订阅费，新加坡政府直接给你包了！ | [查看原帖](https://ping4u.cc/deals/x-2134876730536157525) |
+| ChatGPT、Google AI Pro、Manus AI、Microsoft 365、Singtel、Canva、MiniMax | 🚨 新加坡政府居然开始给老百姓发 ChatGPT Plus 了？？？ | [查看原帖](https://ping4u.cc/deals/x-2134875458697146706) |
+| MOSS-VL | ☀️ 早安，今天的羊毛来了！ | [查看原帖](https://ping4u.cc/deals/x-2134863414812168624) |
+| Keenable | 卧槽，每月 10 万次搜索 API 直接免费，折算 400 美元额度 🔥 | [查看原帖](https://ping4u.cc/deals/x-2134976171599089933) |
+| Ardor | 免费获取 25 美元额度，可以使用GPT-6&#46;3 Astra | [查看原帖](https://ping4u.cc/deals/x-2134933995599397267) |
+| Perch AI、DeepSeek | 想免费跑通 DeepSeek V4&#46;1 Flash 1214 长上下文的，这两天有一波全套餐不限量的窗口可接 | [查看原帖](https://ping4u.cc/deals/x-2134855216558399823) |
 <!-- AUTO-DEALS-AI:END -->
 
 ---

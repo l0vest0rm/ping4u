@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 排障求助与交流（GitHub Discussions）
+    url: https://github.com/l0vest0rm/ping4u/discussions
+    about: 代理分流排障、封号申诉经验、中转站选型讨论请优先发到 Discussions
+  - name: 在线 IP / WebRTC / 分流出口体检
+    url: https://ping4u.cc/ip
+    about: 提交风控或地区问题前，建议先跑一次浏览器端出口与分流检测

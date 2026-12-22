@@ -1,0 +1,4 @@
+# Keep GitHub Linguist focused on hand-authored diagnostic tools (Rust CLI / Shell).
+data/*.json linguist-generated=true
+rules/* linguist-generated=true
+scripts/*.mjs linguist-generated=true

@@ -6,17 +6,18 @@
 
 | 品牌标签 | 原帖标题 | 来源 |
 | --- | --- | --- |
-| 丽萨主机、LisaHost、荫云、Yinyun | 要哔哩哔哩把 IP 定位在台湾，看的是 IP 本身是不是台湾原生，不是套餐名字里写了台湾。NAT 可以，但共享 IP 也得是台湾… | [查看原帖](https://ping4u.cc/deals/x-2132015413789888721) |
-| 搬瓦工 | 长期托管海外项目最怕小商家动不动失联或丢数据，想换机房还得自己重新买机、手动迁库折腾半天。 | [查看原帖](https://ping4u.cc/deals/x-2132015163763007778) |
-| PanstarCloud | PanstarCloud JPS Mini | [查看原帖](https://ping4u.cc/deals/x-2132003428897566941) |
-| 丽萨主机、LisaHost | 丽萨主机 LisaHost 美国家庭宽带住宅 IP VDS ！ | [查看原帖](https://ping4u.cc/deals/x-2131985228239683890) |
-| RAKsmart | 双 ISP DIA：最高 7 折 | [查看原帖](https://ping4u.cc/deals/x-2131983997685448845) |
-| DMIT | $36.90/年拿下 DMIT 香港 4000Mbps(4Gbps) 大端口，流量超额后还保留 50Mbps 不限流量兜底，免初装费。 | [查看原帖](https://ping4u.cc/deals/x-2131969865820897659) |
-| Aurora Cloud | Aurora Cloud Los Angeles | [查看原帖](https://ping4u.cc/deals/x-2131964979624706109) |
-| 搬瓦工 | 想找一台既离国内近、晚高峰三网回程又不掉链子，同时还自带快照备份省去运维焦虑的日本节点，挑来挑去往往要在延迟和线路之间做妥协。 | [查看原帖](https://ping4u.cc/deals/x-2131954764132798538) |
+| 当云 | 🇺🇸 当云（DangYun）美国洛杉矶三网双程精品 VPS：电信 CN2 GIA、联通 AS9929、移动 CMIN2，半年付 … | [查看原帖](https://ping4u.cc/deals/x-2134993220820176963) |
+| JustHost | ❄️ JustHost 冬至促销！香港、新加坡、纽约等全球多地不限流量 VPS，年付首年6折，或新购续费长期8折！ | [查看原帖](https://ping4u.cc/deals/x-2134989168451408099) |
+| 丽萨主机、LisaHost | 丽萨主机上线澳大利亚家庭住宅双ISP VPS&#58;9折循环优惠79&#46;2元/月起,独享纯净IP,解锁TikTok/AI全家桶及流媒体 | [查看原帖](https://ping4u.cc/deals/x-2134986232275046662) |
+| Dotdotnetworks | 既想要三网直连，又怕高配价格劝退，Dotdotnetworks 这 4 档美国 CN2 GIA 现货算是把硬件和线路绑到一起了。 | [查看原帖](https://ping4u.cc/deals/x-2134986067807981750) |
+| lisahost&#46;com | 【&#35;新品上线 &#35;新区上架 &#35;澳大利亚悉尼 &#35;ping0家宽 &#35;双isp原生住宅 】澳大利亚悉尼双ISP原生住宅IP大带宽VPS | [查看原帖](https://ping4u.cc/deals/x-2134981741895098380) |
+| ATTVPS | 🇺🇸 ATTVPS 美国加州尔湾真家宽住宅 IP VPS：AT&#38;T 公寓光纤接入，可装 Windows，完整模拟美国人本地环境使… | [查看原帖](https://ping4u.cc/deals/x-2134973405011255440) |
+| — | 干杯云 美国加州 AT&#38;T 商业宽带 PRO · 网关升级版 | [查看原帖](https://ping4u.cc/deals/x-2134940641591509294) |
+| CloudleadINNO、Isvoro、DediOne、ZgoCloud、ZoroCloud | 圣诞捡漏最优线路 VPS，一个月只要 2 刀多！🎄 | [查看原帖](https://ping4u.cc/deals/x-2134934753082048667) |
+| CSTserver、NovixLink、QQG&#46;NET | 美西（洛杉矶）月付 ¥70 以内，按近期站内信息筛出 3 个不同取向的选项（价格与库存以商家实时页面为准） | [查看原帖](https://ping4u.cc/deals/x-2134876604577006055) |
 
 [查看更多VPS 与云主机原帖](https://ping4u.cc/deals?tag=product%3Avps) · [全部分类](README.md)
 
 [ChatGPT](brands/chatgpt.md) · [Claude](brands/claude.md) · [Gemini](brands/gemini.md) · [Cursor](brands/cursor.md) · [AI API 渠道比价](../ai-pricing/README.md)
 
-内容更新：2026-12-13 UTC
+内容更新：2026-12-22 UTC

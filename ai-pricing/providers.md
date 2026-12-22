@@ -6,50 +6,50 @@
 
 | 服务商 | 收录系列 |
 | --- | --- |
-| [鑫旺Neko API](https://ping4u.cc/api-transit/790053500-com) | ChatGPT、Claude、Gemini、DeepSeek、Grok、GLM、Kimi、图片生成、视频生成 |
-| [猫肥NekoAPI](https://ping4u.cc/api-transit/999555999-com) | ChatGPT、Claude、Gemini、DeepSeek、Grok、GLM、Kimi、图片生成 |
-| [RTOC AI](https://ping4u.cc/api-transit/ai-rtoc-cc) | ChatGPT、Claude、Gemini、DeepSeek、Grok、GLM、Kimi、Qwen、图片生成 |
+| [鑫旺Neko API](https://ping4u.cc/api-transit/790053500-com) | Claude、ChatGPT、视频生成、Grok、图片生成、DeepSeek、Gemini、GLM、Kimi |
+| [猫肥NekoAPI](https://ping4u.cc/api-transit/999555999-com) | Claude、ChatGPT、图片生成、Kimi、Grok、GLM、DeepSeek、Gemini |
+| [RTOC AI](https://ping4u.cc/api-transit/ai-rtoc-cc) | Claude、ChatGPT、GLM、图片生成、Gemini、Kimi、Grok、Qwen、DeepSeek |
 | [星链AI](https://ping4u.cc/api-transit/aixlau-me) | ChatGPT |
-| [AL-API](https://ping4u.cc/api-transit/aliuapi-top) | ChatGPT、DeepSeek、GLM、Kimi、Qwen |
-| [AllTokens](https://ping4u.cc/api-transit/alltokens-cc) | ChatGPT、Claude、Gemini、DeepSeek、Grok、GLM、Kimi、Qwen |
-| [艾派API](https://ping4u.cc/api-transit/apaiai-com) | ChatGPT、Claude、Gemini、DeepSeek、Grok、GLM、Kimi |
-| [皓悦 API](https://ping4u.cc/api-transit/api-1pkapi-com) | ChatGPT、Claude、DeepSeek、Grok、GLM、Kimi、Qwen、图片生成、视频生成 |
-| [APINode](https://ping4u.cc/api-transit/apinode-ltd) | ChatGPT、Claude、图片生成 |
+| [AL-API](https://ping4u.cc/api-transit/aliuapi-top) | ChatGPT、GLM、Qwen、DeepSeek、Kimi |
+| [AllTokens](https://ping4u.cc/api-transit/alltokens-cc) | ChatGPT、Claude、Kimi、Qwen、GLM、DeepSeek、Grok、Gemini |
+| [艾派API](https://ping4u.cc/api-transit/apaiai-com) | ChatGPT、DeepSeek、Claude、Kimi、Gemini、Grok、GLM |
+| [皓悦 API](https://ping4u.cc/api-transit/api-1pkapi-com) | ChatGPT、Claude、Kimi、Grok、图片生成、视频生成、Qwen、GLM、DeepSeek |
+| [APINode](https://ping4u.cc/api-transit/apinode-ltd) | Claude、图片生成、ChatGPT |
 | [贝贝](https://ping4u.cc/api-transit/bb-api-com) | ChatGPT、Claude、DeepSeek |
-| [BMCCA](https://ping4u.cc/api-transit/cca-maya-today) | ChatGPT、Claude |
-| [Sidrune AI](https://ping4u.cc/api-transit/cn-sidrune-ai) | ChatGPT、Claude、Gemini、DeepSeek、Grok、GLM、Kimi、Qwen、图片生成、视频生成 |
-| [Codebot](https://ping4u.cc/api-transit/codebot-one) | ChatGPT、Claude、DeepSeek、GLM、图片生成 |
-| [CodeKey](https://ping4u.cc/api-transit/codekey-ai) | ChatGPT、Claude、Gemini、DeepSeek、Grok、GLM、Kimi、图片生成、视频生成 |
-| [codex666ai](https://ping4u.cc/api-transit/codex666ai-com) | ChatGPT、Claude、Gemini、DeepSeek、Grok、GLM、Kimi、图片生成、视频生成 |
+| [BMCCA](https://ping4u.cc/api-transit/cca-maya-today) | Claude、ChatGPT |
+| [Sidrune AI](https://ping4u.cc/api-transit/cn-sidrune-ai) | 图片生成、Claude、ChatGPT、Gemini、视频生成、Qwen、Kimi、Grok、DeepSeek、GLM |
+| [Codebot](https://ping4u.cc/api-transit/codebot-one) | Claude、ChatGPT、图片生成、DeepSeek、GLM |
+| [CodeKey](https://ping4u.cc/api-transit/codekey-ai) | ChatGPT、图片生成、Claude、Gemini、GLM、Grok、DeepSeek、视频生成、Kimi |
+| [codex666ai](https://ping4u.cc/api-transit/codex666ai-com) | ChatGPT、GLM、图片生成、Claude、Gemini、Grok、DeepSeek、Kimi、视频生成 |
 | [浮生云算](https://ping4u.cc/api-transit/fushengyunsuan-cn) | ChatGPT、图片生成 |
-| [GPTZZZ](https://ping4u.cc/api-transit/gptzzz-ai) | ChatGPT、Claude、DeepSeek、Grok、GLM |
-| [合聚API](https://ping4u.cc/api-transit/hejuapi-com) | ChatGPT、Claude、DeepSeek、图片生成、视频生成 |
-| [HubCore](https://ping4u.cc/api-transit/hubcore-cn) | ChatGPT、Claude、Gemini、DeepSeek、Grok、GLM、Kimi、图片生成 |
-| [无限星河 Infistar](https://ping4u.cc/api-transit/infistar-ai) | ChatGPT、Claude、Gemini、DeepSeek、Grok、GLM、Kimi、Qwen、图片生成 |
+| [GPTZZZ](https://ping4u.cc/api-transit/gptzzz-ai) | ChatGPT、GLM、DeepSeek、Claude、Grok |
+| [合聚API](https://ping4u.cc/api-transit/hejuapi-com) | Claude、ChatGPT、图片生成、视频生成、DeepSeek |
+| [HubCore](https://ping4u.cc/api-transit/hubcore-cn) | ChatGPT、GLM、图片生成、Claude、Gemini、Grok、Kimi、DeepSeek |
+| [无限星河 Infistar](https://ping4u.cc/api-transit/infistar-ai) | GLM、Claude、Gemini、ChatGPT、图片生成、Grok、Kimi、Qwen、DeepSeek |
 | [卡拉 Khala](https://ping4u.cc/api-transit/khala-online) | ChatGPT、Claude、DeepSeek、Grok |
-| [灵绘 AI](https://ping4u.cc/api-transit/linghui-ai-com) | ChatGPT、Claude、Gemini、DeepSeek、GLM、图片生成 |
-| [MFAPI](https://ping4u.cc/api-transit/mfttai-com) | ChatGPT、Claude、Gemini、DeepSeek、Grok、GLM、Kimi、图片生成 |
-| [NC API](https://ping4u.cc/api-transit/ncncapi-top) | ChatGPT、Claude、Grok、图片生成、视频生成 |
-| [DragonAPI](https://ping4u.cc/api-transit/newapi-dragon3api-com) | ChatGPT、Claude、Gemini、DeepSeek、GLM、Kimi、Qwen、视频生成 |
-| [OneHop](https://ping4u.cc/api-transit/onehop-ai) | ChatGPT、Claude、Gemini、DeepSeek、GLM、Kimi、图片生成 |
-| [packycode](https://ping4u.cc/api-transit/packyapi-com) | ChatGPT、Claude、Gemini、DeepSeek、Grok、GLM、Kimi、Qwen、图片生成、视频生成 |
-| [去哪API](https://ping4u.cc/api-transit/qunaapi-com) | ChatGPT、Claude、Gemini、DeepSeek、Grok、GLM、Kimi、Qwen、图片生成 |
-| [RelayCore](https://ping4u.cc/api-transit/relaycore-cn) | ChatGPT、Claude、Gemini、DeepSeek、Grok、GLM、Kimi、Qwen、图片生成 |
-| [Sub Callai One](https://ping4u.cc/api-transit/sub-callai-one) | ChatGPT、Claude、Grok、图片生成、视频生成 |
-| [Toship](https://ping4u.cc/api-transit/sub-toship-org) | ChatGPT、Claude、Gemini、DeepSeek、Grok、图片生成、视频生成 |
-| [TokenFree](https://ping4u.cc/api-transit/tokenfree-dev) | ChatGPT、Claude、Gemini、DeepSeek、Grok、GLM、Kimi、图片生成、视频生成 |
-| [tokenshop](https://ping4u.cc/api-transit/tokenshop-homes) | ChatGPT、Claude、Gemini、DeepSeek、Grok、GLM、Kimi、Qwen、图片生成、视频生成 |
-| [Top-API](https://ping4u.cc/api-transit/topapi-io) | ChatGPT、Claude、Gemini、DeepSeek、Grok、Kimi、图片生成 |
+| [灵绘 AI](https://ping4u.cc/api-transit/linghui-ai-com) | ChatGPT、Claude、Gemini、GLM、DeepSeek、图片生成 |
+| [MFAPI](https://ping4u.cc/api-transit/mfttai-com) | Claude、ChatGPT、图片生成、DeepSeek、GLM、Gemini、Grok、Kimi |
+| [NC API](https://ping4u.cc/api-transit/ncncapi-top) | Claude、ChatGPT、Grok、图片生成、视频生成 |
+| [DragonAPI](https://ping4u.cc/api-transit/newapi-dragon3api-com) | 视频生成、Gemini、Claude、ChatGPT、GLM、Qwen、Kimi、DeepSeek |
+| [OneHop](https://ping4u.cc/api-transit/onehop-ai) | ChatGPT、Claude、Kimi、图片生成、Gemini、DeepSeek、GLM |
+| [packycode](https://ping4u.cc/api-transit/packyapi-com) | GLM、ChatGPT、Claude、Kimi、Grok、视频生成、图片生成、Qwen、Gemini、DeepSeek |
+| [去哪API](https://ping4u.cc/api-transit/qunaapi-com) | Claude、Grok、DeepSeek、ChatGPT、图片生成、GLM、Gemini、Kimi、Qwen |
+| [RelayCore](https://ping4u.cc/api-transit/relaycore-cn) | Claude、ChatGPT、Gemini、Qwen、Kimi、DeepSeek、Grok、GLM、图片生成 |
+| [Sub Callai One](https://ping4u.cc/api-transit/sub-callai-one) | 图片生成、ChatGPT、Claude、视频生成、Grok |
+| [Toship](https://ping4u.cc/api-transit/sub-toship-org) | Claude、ChatGPT、Gemini、图片生成、Grok、DeepSeek、视频生成 |
+| [TokenFree](https://ping4u.cc/api-transit/tokenfree-dev) | Claude、GLM、DeepSeek、图片生成、Gemini、ChatGPT、Kimi、视频生成、Grok |
+| [tokenshop](https://ping4u.cc/api-transit/tokenshop-homes) | Gemini、DeepSeek、ChatGPT、GLM、Grok、图片生成、Claude、视频生成、Kimi、Qwen |
+| [Top-API](https://ping4u.cc/api-transit/topapi-io) | Gemini、ChatGPT、Claude、Grok、Kimi、图片生成、DeepSeek |
 | [悠米AI中转](https://ping4u.cc/api-transit/umapis-com) | ChatGPT |
-| [WAWA ZZ API](https://ping4u.cc/api-transit/wawazz-xyz) | ChatGPT、Claude、Gemini、DeepSeek、Grok、GLM、Kimi、图片生成 |
-| [WC AI](https://ping4u.cc/api-transit/wcapis-com) | ChatGPT、Claude、Gemini、DeepSeek、Grok、GLM、Kimi、图片生成、视频生成 |
-| [悟空api](https://ping4u.cc/api-transit/wukong-support) | ChatGPT、Claude、Gemini、DeepSeek、Grok、GLM、Kimi、图片生成、视频生成 |
-| [無忧 Ai](https://ping4u.cc/api-transit/wuyouai-online) | ChatGPT、Claude、Gemini、DeepSeek、Grok、GLM、Kimi、Qwen、图片生成 |
-| [XINGYI API](https://ping4u.cc/api-transit/xingyi888-com) | ChatGPT、Claude、Gemini、DeepSeek、图片生成 |
-| [远桥云 API](https://ping4u.cc/api-transit/yuanqiaoyun-com) | ChatGPT、Claude、Gemini、DeepSeek、Grok、GLM、Kimi、Qwen、图片生成、视频生成 |
-| [天机阁](https://ping4u.cc/api-transit/yujianwudi-top) | ChatGPT、Claude、Gemini、DeepSeek、Grok、GLM、Kimi、Qwen、图片生成 |
-| [Zivv](https://ping4u.cc/api-transit/zivv-pro) | ChatGPT、Claude、Gemini、DeepSeek、GLM、Qwen、图片生成、视频生成 |
+| [WAWA ZZ API](https://ping4u.cc/api-transit/wawazz-xyz) | ChatGPT、Claude、GLM、Gemini、图片生成、DeepSeek、Grok、Kimi |
+| [WC AI](https://ping4u.cc/api-transit/wcapis-com) | ChatGPT、Gemini、Claude、GLM、图片生成、Kimi、DeepSeek、视频生成、Grok |
+| [悟空api](https://ping4u.cc/api-transit/wukong-support) | 图片生成、ChatGPT、Claude、Gemini、DeepSeek、GLM、Kimi、视频生成、Grok |
+| [無忧 Ai](https://ping4u.cc/api-transit/wuyouai-online) | ChatGPT、Gemini、Claude、Grok、GLM、图片生成、DeepSeek、Qwen、Kimi |
+| [XINGYI API](https://ping4u.cc/api-transit/xingyi888-com) | ChatGPT、Gemini、图片生成、Claude、DeepSeek |
+| [远桥云 API](https://ping4u.cc/api-transit/yuanqiaoyun-com) | Qwen、Claude、Gemini、视频生成、ChatGPT、DeepSeek、图片生成、GLM、Grok、Kimi |
+| [天机阁](https://ping4u.cc/api-transit/yujianwudi-top) | Claude、Kimi、Gemini、ChatGPT、图片生成、GLM、Grok、Qwen、DeepSeek |
+| [Zivv](https://ping4u.cc/api-transit/zivv-pro) | Claude、ChatGPT、图片生成、Gemini、DeepSeek、GLM、Qwen、视频生成 |
 
 [比价总览](README.md) · [全部渠道](providers.md) · [羊毛党优惠](../deals/README.md)
 
-内容更新：2026-12-13 UTC
+内容更新：2026-12-22 UTC

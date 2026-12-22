@@ -8,8 +8,8 @@
 
 | 渠道与详情 | 代表分组 | 模型倍率 |
 | --- | --- | --- |
-| [無忧 Ai](https://ping4u.cc/api-transit/wuyouai-online) | GPT生图 | 0.07× |
-| [APINode](https://ping4u.cc/api-transit/apinode-ltd) | 0.08x / GPT-福利分组（蹬完即无） | 0.08× |
+| [無忧 Ai](https://ping4u.cc/api-transit/wuyouai-online) | GPT生图 | 0.065× |
+| [APINode](https://ping4u.cc/api-transit/apinode-ltd) | 0&#46;08x &#124; GPT-福利分组（蹬完即无） | 0.08× |
 | [灵绘 AI](https://ping4u.cc/api-transit/linghui-ai-com) | GPT-image-2 | 0.08× |
 | [NC API](https://ping4u.cc/api-transit/ncncapi-top) | grok-heavy | 0.18× |
 | [皓悦 API](https://ping4u.cc/api-transit/api-1pkapi-com) | Grok-Ultra高并发 | 0.2× |
@@ -19,21 +19,21 @@
 | [OneHop](https://ping4u.cc/api-transit/onehop-ai) | Official | 1× |
 | [tokenshop](https://ping4u.cc/api-transit/tokenshop-homes) | 【生图/视频】不要聊天 | 1× |
 | [WC AI](https://ping4u.cc/api-transit/wcapis-com) | 【生图/视频】不要聊天 | 37.5× |
-| [鑫旺Neko API](https://ping4u.cc/api-transit/790053500-com) | Grok-4.6《free号池》 | — |
+| [鑫旺Neko API](https://ping4u.cc/api-transit/790053500-com) | Grok-4&#46;6《free号池》 | — |
 | [猫肥NekoAPI](https://ping4u.cc/api-transit/999555999-com) | gpt-绘画 | — |
 | [RTOC AI](https://ping4u.cc/api-transit/ai-rtoc-cc) | 14 生图 | — |
 | [Sidrune AI](https://ping4u.cc/api-transit/cn-sidrune-ai) | Gemini-逆 | — |
 | [CodeKey](https://ping4u.cc/api-transit/codekey-ai) | Grok丨Ultra 订阅号池丨自建号池 | — |
 | [浮生云算](https://ping4u.cc/api-transit/fushengyunsuan-cn) | 生图非4k | — |
 | [合聚API](https://ping4u.cc/api-transit/hejuapi-com) | GPT-image-2 | — |
-| [HubCore](https://ping4u.cc/api-transit/hubcore-cn) | Codex / Pro3 / 不降智 | — |
+| [HubCore](https://ping4u.cc/api-transit/hubcore-cn) | Codex &#124; Pro3 &#124; 不降智 | — |
 | [无限星河 Infistar](https://ping4u.cc/api-transit/infistar-ai) | 多渠道混合-AH | — |
 | [MFAPI](https://ping4u.cc/api-transit/mfttai-com) | Gemini | — |
 | [packycode](https://ping4u.cc/api-transit/packyapi-com) | image-sale | — |
-| [去哪API](https://ping4u.cc/api-transit/qunaapi-com) | 不超分1.5k | — |
+| [去哪API](https://ping4u.cc/api-transit/qunaapi-com) | 不超分1&#46;5k | — |
 | [RelayCore](https://ping4u.cc/api-transit/relaycore-cn) | 生图 | — |
 | [Sub Callai One](https://ping4u.cc/api-transit/sub-callai-one) | grok heavy | — |
-| [TokenFree](https://ping4u.cc/api-transit/tokenfree-dev) | Nano-Banana(0.07/张) | — |
+| [TokenFree](https://ping4u.cc/api-transit/tokenfree-dev) | Nano-Banana(0&#46;07/张) | — |
 | [Top-API](https://ping4u.cc/api-transit/topapi-io) | 夯爆了【图】 | — |
 | [WAWA ZZ API](https://ping4u.cc/api-transit/wawazz-xyz) | gpt-plus-稳定分组 | — |
 | [悟空api](https://ping4u.cc/api-transit/wukong-support) | gemini官渠 | — |
@@ -54,14 +54,14 @@
 | [皓悦 API](https://ping4u.cc/api-transit/api-1pkapi-com) | Grok-Ultra高并发 | 0.2× |
 | [Toship](https://ping4u.cc/api-transit/sub-toship-org) | Grok-Heavy高井发 | 0.45× |
 | [Sidrune AI](https://ping4u.cc/api-transit/cn-sidrune-ai) | Seedance-官转-标准版 | 0.8× |
-| [远桥云 API](https://ping4u.cc/api-transit/yuanqiaoyun-com) | seedance | 20.63× |
+| [远桥云 API](https://ping4u.cc/api-transit/yuanqiaoyun-com) | seedance | 20.625× |
 | [WC AI](https://ping4u.cc/api-transit/wcapis-com) | 【生图/视频】不要聊天 | 37.5× |
 | [合聚API](https://ping4u.cc/api-transit/hejuapi-com) | seedance | 236.25× |
 | [鑫旺Neko API](https://ping4u.cc/api-transit/790053500-com) | Grok-Ultra【生图、视频】 | — |
 | [DragonAPI](https://ping4u.cc/api-transit/newapi-dragon3api-com) | 视频 | — |
 | [packycode](https://ping4u.cc/api-transit/packyapi-com) | video | — |
 | [Sub Callai One](https://ping4u.cc/api-transit/sub-callai-one) | grok heavy | — |
-| [TokenFree](https://ping4u.cc/api-transit/tokenfree-dev) | Grok生图/视频（0.08元/张） | — |
+| [TokenFree](https://ping4u.cc/api-transit/tokenfree-dev) | Grok生图/视频（0&#46;08元/张） | — |
 | [tokenshop](https://ping4u.cc/api-transit/tokenshop-homes) | 【生图/视频】不要聊天 | — |
 | [悟空api](https://ping4u.cc/api-transit/wukong-support) | gork | — |
 | [Zivv](https://ping4u.cc/api-transit/zivv-pro) | Bailian HappyHorse | — |
@@ -70,4 +70,4 @@
 
 [比价总览](README.md) · [全部渠道](providers.md) · [羊毛党优惠](../deals/README.md)
 
-内容更新：2026-12-13 UTC
+内容更新：2026-12-22 UTC

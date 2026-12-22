@@ -6,17 +6,18 @@
 
 | 品牌标签 | 原帖标题 | 来源 |
 | --- | --- | --- |
-| Gemini、Google AI Pro、阿里云、DreamTo AI | 12月13日 AI 羊毛汇总｜Gemini 企业版 5 席免费 1 个月、Google 订阅每月再送最高 100 刀，建议先收藏 | [查看原帖](https://ping4u.cc/deals/x-2131989171430412319) |
-| GPT-6&#46;3 Astra、Claude | Tibo 放出 500 个 Pro 100 首月免费码，私信就能领去试 GPT-6.3 Astra。 | [查看原帖](https://ping4u.cc/deals/x-2131987125142753600) |
-| ChatGPT | 想免费用一个月 GPT-6.3 Astra？现在发条私信就有机会 | [查看原帖](https://ping4u.cc/deals/x-2131986252442583459) |
-| ChatGPT、Bybit | 目前低成本用上 GPT-6.3 Astra 的路子，0 元直接开 5 个 ChatGPT Business 席位 | [查看原帖](https://ping4u.cc/deals/x-2131888778059055147) |
-| ChatGPT、Gemini、Google AI Pro、阿里云 | 12 月 12 日 AI 羊毛日报｜6.3三倍额度缩水，Gemini限免30天 | [查看原帖](https://ping4u.cc/deals/x-2131751436694536463) |
-| ChatGPT | A new way to get free GPT-6.3 Astra access, with a daily quota o… | [查看原帖](https://ping4u.cc/deals/x-2131744483826172347) |
-| ChatGPT | 这绝对是用上 GPT-6.3 Astra 最爽的办法！ | [查看原帖](https://ping4u.cc/deals/x-2131736739811123519) |
-| Google、Google AI Pro、Gemini | Google 全家桶白嫖大合集来了！免费领一年 Gemini、300 美元云服务器、每月 100 刀额度……你漏了多少？ | [查看原帖](https://ping4u.cc/deals/x-2131683795380388050) |
+| ChatGPT Business、ElevenLabs、AWS、Higgsfield、Notion、Make、Gamma、HubSpot、Google Ads、LinkedIn Ads、OpenAI、Google | 🚨 ChatGPT Business 买一送一又来了！顺手还能申请价值 3588 刀的 ElevenLabs 一年会员，外加 5000 刀 AWS 额度！ | [查看原帖](https://ping4u.cc/deals/x-2134988495110406329) |
+| ChatGPT、Google AI Pro、Manus AI、Microsoft 365、Singtel、Canva、MiniMax | 羡慕哭了！新加坡政府直接发钱送 AI 会员了，而且是 ChatGPT Plus、Google AI Pro、Manus 等 5 选 1，免费白嫖整整半年！ | [查看原帖](https://ping4u.cc/deals/x-2134984390375837970) |
+| ChatGPT Business、HubSpot | &#36;10 用一年 ChatGPT Business？有网友说跑通了，但跟官网写的不一样。 | [查看原帖](https://ping4u.cc/deals/x-2134982535080010041) |
+| ChatGPT Business、ChatGPT、ElevenLabs、AWS、Notion、HubSpot | ChatGPT Business 这次是真买一送一：年付订阅每买 1 个标准席位，就送 1 个免费标准席位，免费席位能用 12 … | [查看原帖](https://ping4u.cc/deals/x-2134958720388112398) |
+| ChatGPT、HubSpot | 🚨 10 刀拿下整整一年的 ChatGPT Team 单席位？！原价 300 刀，算下来一个月不到 1 刀！！！ | [查看原帖](https://ping4u.cc/deals/x-2134955432708087948) |
+| Claude、Hey Momo | 🔥 Muse 迎来竞争对手了？免费体验 Claude Opus 5&#46;5！ | [查看原帖](https://ping4u.cc/deals/x-2134928395809292486) |
+| ChatGPT、Google AI Pro、Manus AI、Microsoft 365、Singtel | 🚨 ChatGPT Plus 一口气白嫖 6 个月！价值 120 美元的订阅费，新加坡政府直接给你包了！ | [查看原帖](https://ping4u.cc/deals/x-2134876730536157525) |
+| ChatGPT、Google AI Pro、Manus AI、Microsoft 365、Singtel、Canva、MiniMax | 🚨 新加坡政府居然开始给老百姓发 ChatGPT Plus 了？？？ | [查看原帖](https://ping4u.cc/deals/x-2134875458697146706) |
+| MOSS-VL | ☀️ 早安，今天的羊毛来了！ | [查看原帖](https://ping4u.cc/deals/x-2134863414812168624) |
 
 [查看更多AI 订阅原帖](https://ping4u.cc/deals?tag=product%3Allm_subscription) · [全部分类](README.md)
 
 [ChatGPT](brands/chatgpt.md) · [Claude](brands/claude.md) · [Gemini](brands/gemini.md) · [Cursor](brands/cursor.md) · [AI API 渠道比价](../ai-pricing/README.md)
 
-内容更新：2026-12-13 UTC
+内容更新：2026-12-22 UTC

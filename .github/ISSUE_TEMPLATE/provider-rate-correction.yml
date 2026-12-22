@@ -1,0 +1,30 @@
+name: API 中转站 / 比价数据纠错
+description: 反馈中转站倍率变动、充值汇率差异、Prompt Cache 计费规则或新增渠道建议
+title: "[Pricing] "
+labels: ["pricing"]
+body:
+  - type: dropdown
+    id: issue_type
+    attributes:
+      label: 反馈类型
+      options:
+        - 代表分组倍率已变动
+        - 充值汇率 / 手续费口径补充
+        - Prompt Cache 缓存计费异常或误算
+        - 建议收录新渠道 / 反馈渠道已跑路或停服
+    validations:
+      required: true
+  - type: input
+    id: station
+    attributes:
+      label: 渠道名称与官网域名
+      placeholder: 例如：xxx-relay（https://...）
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 实测依据与当前口径
+      description: 请说明模型名称、分组名、官方定价页截图或实测扣费记录（请务必抹去 API Key 与账号信息）
+    validations:
+      required: true

@@ -17,21 +17,21 @@
 | [灵绘 AI](https://ping4u.cc/api-transit/linghui-ai-com) | Claude-Kiro | 0.13× |
 | [鑫旺Neko API](https://ping4u.cc/api-transit/790053500-com) | 无限制-CC Test满分 | 0.2× |
 | [codex666ai](https://ping4u.cc/api-transit/codex666ai-com) | kiro | 0.25× |
-| [无限星河 Infistar](https://ping4u.cc/api-transit/infistar-ai) | KIRO-I | 0.29× |
+| [无限星河 Infistar](https://ping4u.cc/api-transit/infistar-ai) | KIRO-I | 0.285714× |
 | [OneHop](https://ping4u.cc/api-transit/onehop-ai) | Official | 0.3× |
 | [tokenshop](https://ping4u.cc/api-transit/tokenshop-homes) | 【特价ccp】 | 0.3× |
 | [Sub Callai One](https://ping4u.cc/api-transit/sub-callai-one) | claude-kiro | 0.35× |
-| [CodeKey](https://ping4u.cc/api-transit/codekey-ai) | Claude.反重力渠道 | 0.4× |
-| [GPTZZZ](https://ping4u.cc/api-transit/gptzzz-ai) | claude_kiro | 0.4× |
+| [CodeKey](https://ping4u.cc/api-transit/codekey-ai) | Claude&#46;反重力渠道 | 0.4× |
+| [GPTZZZ](https://ping4u.cc/api-transit/gptzzz-ai) | claude&#95;kiro | 0.4× |
 | [Top-API](https://ping4u.cc/api-transit/topapi-io) | CC企业级 | 0.45× |
-| [APINode](https://ping4u.cc/api-transit/apinode-ltd) | 0.55x / 正价 Claude Kiro 分组 | 0.55× |
-| [猫肥NekoAPI](https://ping4u.cc/api-transit/999555999-com) | CCMAX无注入 | 0.65× |
-| [去哪API](https://ping4u.cc/api-transit/qunaapi-com) | A02-Claude Max | 0.7× |
+| [APINode](https://ping4u.cc/api-transit/apinode-ltd) | 0&#46;55x &#124; 正价 Claude Kiro 分组 | 0.55× |
+| [猫肥NekoAPI](https://ping4u.cc/api-transit/999555999-com) | CCMAX纯毛子货无注入 | 0.65× |
+| [去哪API](https://ping4u.cc/api-transit/qunaapi-com) | A02-Claude Max（可蒸馏） | 0.7× |
 | [Toship](https://ping4u.cc/api-transit/sub-toship-org) | claude | 0.9× |
 | [RelayCore](https://ping4u.cc/api-transit/relaycore-cn) | Claude–ccm… | 0.96× |
 | [NC API](https://ping4u.cc/api-transit/ncncapi-top) | claude-max-企业 | 1× |
 | [MFAPI](https://ping4u.cc/api-transit/mfttai-com) | 官转 | 1.1× |
-| [TokenFree](https://ping4u.cc/api-transit/tokenfree-dev) | 11_CCMax–企业 | 1.1× |
+| [TokenFree](https://ping4u.cc/api-transit/tokenfree-dev) | 11&#95;CCMax–企业 | 1.1× |
 | [DragonAPI](https://ping4u.cc/api-transit/newapi-dragon3api-com) | claude-max企业 | 1.2× |
 | [WC AI](https://ping4u.cc/api-transit/wcapis-com) | 【CC-Max】 | 1.2× |
 | [天机阁](https://ping4u.cc/api-transit/yujianwudi-top) | Claude-max | 1.2× |
@@ -45,7 +45,7 @@
 | [艾派API](https://ping4u.cc/api-transit/apaiai-com) | 【A/180】CCmax官key满分过测带真签 0注入 | 1.8× |
 | [packycode](https://ping4u.cc/api-transit/packyapi-com) | cc-expensive | 2.8× |
 | [悟空api](https://ping4u.cc/api-transit/wukong-support) | gemini官渠 | 3× |
-| [BMCCA](https://ping4u.cc/api-transit/cca-maya-today) | claude-特惠 0.5 元/刀 | 4× |
+| [BMCCA](https://ping4u.cc/api-transit/cca-maya-today) | claude-逆向-特惠 0&#46;5 元/刀 | 4× |
 | [Sidrune AI](https://ping4u.cc/api-transit/cn-sidrune-ai) | Claude-AWSB-Premium | 4.7× |
 
 [查看 Claude 实时比价](https://ping4u.cc/api-transit?family=claude)
@@ -54,4 +54,4 @@
 
 [比价总览](README.md) · [全部渠道](providers.md) · [羊毛党优惠](../deals/README.md)
 
-内容更新：2026-12-13 UTC
+内容更新：2026-12-22 UTC

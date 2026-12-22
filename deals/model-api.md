@@ -6,17 +6,18 @@
 
 | 品牌标签 | 原帖标题 | 来源 |
 | --- | --- | --- |
-| Inception Mercury | 100 million tokens for white-collar workers&#33;&#33;&#33;🤣🤣 | [查看原帖](https://ping4u.cc/deals/x-2131899696889335988) |
-| Articul8 | Found a hidden gem&#33;&#33;&#33;🤣🤣 | [查看原帖](https://ping4u.cc/deals/x-2131898581359681662) |
-| OpenAI、GPT-6&#46;2 Astra | No card required&#33;&#33;&#33; 🤣🤣 | [查看原帖](https://ping4u.cc/deals/x-2131897413057343820) |
-| Cohere | Cohere 的免费 Trial API Key 每月最多 1,000 次调用，适合做搜索或 RAG 原型，先看看接入 Embe… | [查看原帖](https://ping4u.cc/deals/x-2131832709722906959) |
-| — | 🆓 PUBG 母公司 KRAFTON 旗下的 Raon-1 mini API 正在限时免费！官方未写截止日，折腾 Agent 的朋友建议先领一把备用。 | [查看原帖](https://ping4u.cc/deals/x-2131608014184481124) |
-| DeepSeek | Free for the taking&#33;&#33;&#33; 🤣🤣 | [查看原帖](https://ping4u.cc/deals/x-2131602647824343515) |
-| 智谱 | 智谱的周末鸡蛋来咯，GLM-5.4 免费送 1 亿 Tokens！ 我已经实测领取成功！ | [查看原帖](https://ping4u.cc/deals/x-2131381197326688591) |
-| 阶跃星辰、TokenPlus | 阶跃旗舰 Step 5，API 免费，还剩 12 小时！ | [查看原帖](https://ping4u.cc/deals/x-2131378015795830807) |
+| Keenable | 卧槽，每月 10 万次搜索 API 直接免费，折算 400 美元额度 🔥 | [查看原帖](https://ping4u.cc/deals/x-2134976171599089933) |
+| Ardor | 免费获取 25 美元额度，可以使用GPT-6&#46;3 Astra | [查看原帖](https://ping4u.cc/deals/x-2134933995599397267) |
+| Perch AI、DeepSeek | 想免费跑通 DeepSeek V4&#46;1 Flash 1214 长上下文的，这两天有一波全套餐不限量的窗口可接 | [查看原帖](https://ping4u.cc/deals/x-2134855216558399823) |
+| Gemini、Google | 100 万 token 只收 0&#46;1 刀，输出还直接免费 | [查看原帖](https://ping4u.cc/deals/x-2134720528070103373) |
+| UCloud Global | 🎄 UCloud Global 开发者圣诞盲盒！仅需 &#36;1 开盒，每盒赠送 10 亿 AI Tokens，最长可用 6 个月！ | [查看原帖](https://ping4u.cc/deals/x-2134704360932385157) |
+| MixRoute | 捡漏了🤣🤣 | [查看原帖](https://ping4u.cc/deals/x-2134598601380905004) |
+| River AI、Kimi | 想让多个编程智能体分头改代码、互审 PR，又不想自费买全套 API 额度，新开源的 River Pilot 给了一个有条件的免费方案 | [查看原帖](https://ping4u.cc/deals/x-2134555611761377349) |
+| OpenRouter、Prime Intellect | 🆓 长文档总要切碎喂 AI 的人，OpenRouter 上新免费模型：INTELLECT-4（free）每天免费 50 次，不用先充值。 | [查看原帖](https://ping4u.cc/deals/x-2134528369991770481) |
+| OpenRouter、Prime Intellect | 284B 的开源模型，今天能在 OpenRouter 白嫖了 | [查看原帖](https://ping4u.cc/deals/x-2134227861372637639) |
 
 [查看更多大模型 API原帖](https://ping4u.cc/deals?tag=product%3Allm_api) · [全部分类](README.md)
 
 [ChatGPT](brands/chatgpt.md) · [Claude](brands/claude.md) · [Gemini](brands/gemini.md) · [Cursor](brands/cursor.md) · [AI API 渠道比价](../ai-pricing/README.md)
 
-内容更新：2026-12-13 UTC
+内容更新：2026-12-22 UTC

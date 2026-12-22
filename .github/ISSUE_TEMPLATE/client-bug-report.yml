@@ -1,0 +1,36 @@
+name: 客户端 / 诊断工具 Bug 反馈
+description: 反馈 Ping4U 桌面端、手机端、check_ai_network.sh 或 ping4u-check CLI 的问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提交前请务必移除日志和截图中的 API Key、配对码、Cookie 与隐私路径；请勿在公开 Issue 发布安全漏洞利用细节。
+  - type: dropdown
+    id: component
+    attributes:
+      label: 涉及组件
+      options:
+        - Ping4U Desktop (macOS)
+        - Ping4U Desktop (Windows)
+        - Ping4U Mobile (iOS / Android)
+        - scripts/check_ai_network.sh
+        - cli/ping4u-check (Rust CLI)
+        - 分流规则 (rules/*.list / *.yaml)
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: 版本与系统环境
+      placeholder: 例如：Ping4U v0.39.5 · macOS 15.2 · Claude Code 1.x
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: 复现步骤、预期结果与实际输出
+      description: 如有终端报错，请粘贴脱敏后的原文
+    validations:
+      required: true

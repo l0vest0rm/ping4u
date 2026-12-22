@@ -8,39 +8,39 @@
 
 | 渠道与详情 | 代表分组 | 模型倍率 |
 | --- | --- | --- |
-| [TokenFree](https://ping4u.cc/api-transit/tokenfree-dev) | 007_国模全模型 | 0.07× |
+| [TokenFree](https://ping4u.cc/api-transit/tokenfree-dev) | 007&#95;国模全模型 | 0.07× |
 | [WC AI](https://ping4u.cc/api-transit/wcapis-com) | 【GLM组】 | 0.09× |
-| [去哪API](https://ping4u.cc/api-transit/qunaapi-com) | H06-稳定版【国模常见最新模型均有】【全类版最稳定】全天稳★★★★ | 0.09× |
+| [去哪API](https://ping4u.cc/api-transit/qunaapi-com) | H06-稳定版【国模常见最新模型均有】【全类版最稳定】全天稳★★★★ | 0.092× |
 | [Codebot](https://ping4u.cc/api-transit/codebot-one) | 国模正常缓存 | 0.1× |
-| [OneHop](https://ping4u.cc/api-transit/onehop-ai) | Official | 0.12× |
+| [OneHop](https://ping4u.cc/api-transit/onehop-ai) | Official | 0.1225× |
 | [無忧 Ai](https://ping4u.cc/api-transit/wuyouai-online) | 智谱官Key-Max | 0.3× |
 | [tokenshop](https://ping4u.cc/api-transit/tokenshop-homes) | 【GLM】 | 0.33× |
 | [鑫旺Neko API](https://ping4u.cc/api-transit/790053500-com) | GLM【官Key】 | 0.35× |
 | [皓悦 API](https://ping4u.cc/api-transit/api-1pkapi-com) | 智谱-Glm | 0.35× |
-| [CodeKey](https://ping4u.cc/api-transit/codekey-ai) | GLM.特惠福利 | 0.37× |
+| [CodeKey](https://ping4u.cc/api-transit/codekey-ai) | GLM&#46;特惠福利 | 0.373333× |
 | [RTOC AI](https://ping4u.cc/api-transit/ai-rtoc-cc) | 10 GLM | 0.4× |
 | [DragonAPI](https://ping4u.cc/api-transit/newapi-dragon3api-com) | 国模-原厂 | 0.45× |
 | [WAWA ZZ API](https://ping4u.cc/api-transit/wawazz-xyz) | GLM | 0.5× |
 | [悟空api](https://ping4u.cc/api-transit/wukong-support) | 国模-官key | 0.5× |
 | [Zivv](https://ping4u.cc/api-transit/zivv-pro) | Bailian GLM | 0.5× |
-| [猫肥NekoAPI](https://ping4u.cc/api-transit/999555999-com) | Glm-5.3-flash | 0.53× |
-| [AL-API](https://ping4u.cc/api-transit/aliuapi-top) | NL - 新国模混池 | 0.53× |
+| [猫肥NekoAPI](https://ping4u.cc/api-transit/999555999-com) | Glm-5&#46;3-flash | 0.533333× |
+| [AL-API](https://ping4u.cc/api-transit/aliuapi-top) | NL - 新国模混池 | 0.533333× |
 | [GPTZZZ](https://ping4u.cc/api-transit/gptzzz-ai) | 国模 | 0.7× |
 | [codex666ai](https://ping4u.cc/api-transit/codex666ai-com) | glm分组 | 0.8× |
-| [无限星河 Infistar](https://ping4u.cc/api-transit/infistar-ai) | 阿里云 / OpenRouter 混合-A | 0.85× |
+| [无限星河 Infistar](https://ping4u.cc/api-transit/infistar-ai) | 阿里云 / OpenRouter 混合-A | 0.851852× |
 | [packycode](https://ping4u.cc/api-transit/packyapi-com) | glm-sale | 1× |
-| [AllTokens](https://ping4u.cc/api-transit/alltokens-cc) | GLM | 1.07× |
-| [HubCore](https://ping4u.cc/api-transit/hubcore-cn) | GLM | 1.07× |
-| [灵绘 AI](https://ping4u.cc/api-transit/linghui-ai-com) | 国模 | 1.07× |
-| [艾派API](https://ping4u.cc/api-transit/apaiai-com) | &#91;G/020&#93; GLM5.3 | 1.08× |
+| [AllTokens](https://ping4u.cc/api-transit/alltokens-cc) | GLM | 1.066667× |
+| [HubCore](https://ping4u.cc/api-transit/hubcore-cn) | GLM | 1.066667× |
+| [灵绘 AI](https://ping4u.cc/api-transit/linghui-ai-com) | 国模 | 1.066667× |
+| [艾派API](https://ping4u.cc/api-transit/apaiai-com) | &#91;G/020&#93; GLM5&#46;3 | 1.081081× |
 | [MFAPI](https://ping4u.cc/api-transit/mfttai-com) | GLM | 1.6× |
-| [RelayCore](https://ping4u.cc/api-transit/relaycore-cn) | GLM 官K | 1.78× |
-| [天机阁](https://ping4u.cc/api-transit/yujianwudi-top) | China-max | 2.67× |
-| [Sidrune AI](https://ping4u.cc/api-transit/cn-sidrune-ai) | GLM | 3.24× |
-| [远桥云 API](https://ping4u.cc/api-transit/yuanqiaoyun-com) | GLM | 3.47× |
+| [RelayCore](https://ping4u.cc/api-transit/relaycore-cn) | GLM 官K | 1.783784× |
+| [天机阁](https://ping4u.cc/api-transit/yujianwudi-top) | China-max | 2.666667× |
+| [Sidrune AI](https://ping4u.cc/api-transit/cn-sidrune-ai) | GLM | 3.243243× |
+| [远桥云 API](https://ping4u.cc/api-transit/yuanqiaoyun-com) | GLM | 3.466667× |
 
 [查看 GLM 实时比价](https://ping4u.cc/api-transit?family=glm)
 
 [比价总览](README.md) · [全部渠道](providers.md) · [羊毛党优惠](../deals/README.md)
 
-内容更新：2026-12-13 UTC
+内容更新：2026-12-22 UTC

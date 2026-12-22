@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-22",
+  "source": "https://ping4u.cc/ip",
+  "license": "MIT",
+  "tiers": {
+    "core": {
+      "description": "日常常驻：仅含主流 AI 官方业务、鉴权、API 与语音/校验子域，绝不劫持通用 Stripe 支付、Cloudflare 挑战页、泛 google.com 或 x.com",
+      "providers": {
+        "anthropic": [
+          "anthropic.com",
+          "claude.ai",
+          "claude.com",
+          "claudeusercontent.com"
+        ],
+        "openai": [
+          "openai.com",
+          "chatgpt.com",
+          "chatgpt.livekit.cloud",
+          "sora.com",
+          "oaistatic.com",
+          "oaiusercontent.com"
+        ],
+        "google_gemini": [
+          "gemini.google.com",
+          "aistudio.google.com",
+          "generativelanguage.googleapis.com",
+          "alkalimakersuite-pa.clients6.google.com",
+          "aisandbox-pa.googleapis.com",
+          "proactivebackend-pa.googleapis.com",
+          "notebooklm.google.com",
+          "notebooklm.google",
+          "jules.google.com",
+          "labs.google"
+        ],
+        "xai_grok": [
+          "grok.com",
+          "x.ai"
+        ],
+        "cursor": [
+          "cursor.sh",
+          "cursor.com",
+          "cursor-cdn.com"
+        ]
+      }
+    },
+    "billing_strict": {
+      "description": "按需开启：仅在绑卡、订阅扣款、封号申诉验证期间临时启用，避免日常劫持普通网站支付与风控验证",
+      "providers": {
+        "payment_and_challenge": [
+          "stripe.com",
+          "stripe.network",
+          "arkoselabs.com",
+          "funcaptcha.com",
+          "challenges.cloudflare.com"
+        ]
+      }
+    }
+  }
+}

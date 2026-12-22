@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-22",
+  "source": "https://ping4u.cc/api-transit",
+  "license": "CC-BY-4.0",
+  "stationCount": 43,
+  "families": [
+    {
+      "key": "gpt",
+      "label": "ChatGPT",
+      "channelCount": 43,
+      "pricedCount": 43,
+      "minRate": 0.02,
+      "maxRate": 2.5,
+      "medianRate": 0.15,
+      "liveUrl": "https://ping4u.cc/api-transit?family=gpt"
+    },
+    {
+      "key": "claude",
+      "label": "Claude",
+      "channelCount": 39,
+      "pricedCount": 39,
+      "minRate": 0.08,
+      "maxRate": 4.7,
+      "medianRate": 0.9,
+      "liveUrl": "https://ping4u.cc/api-transit?family=claude"
+    },
+    {
+      "key": "gemini",
+      "label": "Gemini",
+      "channelCount": 29,
+      "pricedCount": 29,
+      "minRate": 0.1,
+      "maxRate": 3.225194,
+      "medianRate": 0.5,
+      "liveUrl": "https://ping4u.cc/api-transit?family=gemini"
+    },
+    {
+      "key": "deepseek",
+      "label": "DeepSeek",
+      "channelCount": 36,
+      "pricedCount": 36,
+      "minRate": 0.055,
+      "maxRate": 8,
+      "medianRate": 0.34,
+      "liveUrl": "https://ping4u.cc/api-transit?family=deepseek"
+    },
+    {
+      "key": "grok",
+      "label": "Grok",
+      "channelCount": 29,
+      "pricedCount": 29,
+      "minRate": 0.001,
+      "maxRate": 2.5,
+      "medianRate": 0.18,
+      "liveUrl": "https://ping4u.cc/api-transit?family=grok"
+    },
+    {
+      "key": "glm",
+      "label": "GLM",
+      "channelCount": 30,
+      "pricedCount": 30,
+      "minRate": 0.07,
+      "maxRate": 3.466667,
+      "medianRate": 0.5167,
+      "liveUrl": "https://ping4u.cc/api-transit?family=glm"
+    },
+    {
+      "key": "kimi",
+      "label": "Kimi",
+      "channelCount": 27,
+      "pricedCount": 27,
+      "minRate": 0.048,
+      "maxRate": 3.25,
+      "medianRate": 0.5,
+      "liveUrl": "https://ping4u.cc/api-transit?family=kimi"
+    },
+    {
+      "key": "qwen",
+      "label": "Qwen",
+      "channelCount": 15,
+      "pricedCount": 15,
+      "minRate": 0.4,
+      "maxRate": 5,
+      "medianRate": 1,
+      "liveUrl": "https://ping4u.cc/api-transit?family=qwen"
+    },
+    {
+      "key": "image",
+      "label": "图片生成",
+      "channelCount": 33,
+      "pricedCount": 11,
+      "minRate": 0.065,
+      "maxRate": 37.5,
+      "medianRate": 0.35,
+      "liveUrl": "https://ping4u.cc/api-transit?family=image"
+    },
+    {
+      "key": "video",
+      "label": "视频生成",
+      "channelCount": 17,
+      "pricedCount": 9,
+      "minRate": 0.14,
+      "maxRate": 236.25,
+      "medianRate": 0.45,
+      "liveUrl": "https://ping4u.cc/api-transit?family=video"
+    }
+  ]
+}

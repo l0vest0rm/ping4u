@@ -1,0 +1,10 @@
+[package]
+name = "ping4u-check"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Read-only cross-platform AI network, proxy env, and IPv4/IPv6 Happy Eyeballs leak checker by Ping4U"
+repository = "https://github.com/l0vest0rm/ping4u"
+homepage = "https://ping4u.cc/ip"
+
+[dependencies]

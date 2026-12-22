@@ -6,17 +6,18 @@
 
 | 品牌标签 | 原帖标题 | 来源 |
 | --- | --- | --- |
-| RAKsmart | 多 IP 服务器：裸金属云集群 85 折 | [查看原帖](https://ping4u.cc/deals/x-2131984215076163666) |
-| RAKsmart | 新用户首单：75 折 | [查看原帖](https://ping4u.cc/deals/x-2131984130565145069) |
-| RAKsmart | 企业级 CN2：最高 7 折 | [查看原帖](https://ping4u.cc/deals/x-2131984052743999505) |
-| Deepnote | Free for the taking&#33;&#33;&#33; 🤣🤣 | [查看原帖](https://ping4u.cc/deals/x-2131964630063083637) |
-| 阿里云、ACE Music、MOSS、Synthesia | 今晚先说钱，300 块的服务器额度摆这儿了 | [查看原帖](https://ping4u.cc/deals/x-2131728643361812698) |
-| 阿里云 | 居然阿里云香港机能白嫖三个月 | [查看原帖](https://ping4u.cc/deals/x-2131691211031232882) |
-| 阿里云 | 阿里云香港服务器能免费白嫖 3 个月，新用户直接领 300 元试用额度，开香港节点够用一整个季度 | [查看原帖](https://ping4u.cc/deals/x-2131608846636605784) |
-| 阿里云 | 免费额度300元地址aliyun.com/activity/ecs/e | [查看原帖](https://ping4u.cc/deals/x-2131608642822832129) |
+| Hive、PC Place、Gemini、Google AI Studio、heyweb、PopVPN、OpenRouter、ReadyServer、Cloudflare Workers AI、ElevenLabs | 20美元AI额度+144美元建站+每月100小时云电脑，这波免费的不领真亏麻了 🆓 | [查看原帖](https://ping4u.cc/deals/x-2134933325714170243) |
+| Lightning AI | 🤖 直接复制下面这段提示词丢给 Dot | [查看原帖](https://ping4u.cc/deals/x-2134923122751234348) |
+| Lightning AI | 🚨 4 核 16G 的云电脑直接免费送，免绑卡，最离谱的是「续费」方式居然是重启？？？ | [查看原帖](https://ping4u.cc/deals/x-2134923114907566237) |
+| Lightning AI | 又一台免费云电脑，4 核 16G，免绑卡 | [查看原帖](https://ping4u.cc/deals/x-2134885648247238684) |
+| Backblaze | Backblaze B2 前 10GB 存储永久免费，免绑卡，这个适合存备份和图床，我核了官网定价页。 | [查看原帖](https://ping4u.cc/deals/x-2134856962542330364) |
+| LiveTerminal | 2核4G服务器免费一年，原价每月4&#46;99美元，新年活动分批发码 | [查看原帖](https://ping4u.cc/deals/x-2134828233141235908) |
+| LiveTerminal、Hetzner | 🚨 炸裂！2核4G服务器免费白嫖整整一年，Ryzen 9 7950X3D + 4GB DDR5 + 15GB NVMe，不限流量 | [查看原帖](https://ping4u.cc/deals/x-2134707474586591617) |
+| SurferCloud | ☁️ SurferCloud 高性能云服务器限时体验活动：3天 / 7天试用，最低仅需 &#36;1&#46;9！ | [查看原帖](https://ping4u.cc/deals/x-2134705137071555044) |
+| 腾讯云 | 🐧 腾讯云轻量服务器买赠活动：买1年送3个月，99元用15个月！ | [查看原帖](https://ping4u.cc/deals/x-2134676728349913314) |
 
 [查看更多云服务与算力原帖](https://ping4u.cc/deals?tag=product%3Acloud_compute) · [全部分类](README.md)
 
 [ChatGPT](brands/chatgpt.md) · [Claude](brands/claude.md) · [Gemini](brands/gemini.md) · [Cursor](brands/cursor.md) · [AI API 渠道比价](../ai-pricing/README.md)
 
-内容更新：2026-12-13 UTC
+内容更新：2026-12-22 UTC

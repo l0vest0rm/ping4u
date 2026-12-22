@@ -6,17 +6,18 @@
 
 | 品牌标签 | 原帖标题 | 来源 |
 | --- | --- | --- |
-| Patterns | Patterns 这款壁纸生成应用现在免费下载，无广告，也没有订阅。 | [查看原帖](https://ping4u.cc/deals/x-2131917229164032264) |
-| Coursera、Google AI Pro、Google | Coursera 的 Google AI 职业证书附带 3 个月 Google AI Pro 试用。课程订阅在美国、加拿大是每月… | [查看原帖](https://ping4u.cc/deals/x-2131898141087563965) |
-| — | 以前会写不会剪，文章只能躺在公众号里；现在一篇文章，能多活一次✍ | [查看原帖](https://ping4u.cc/deals/x-2131741996213469626) |
-| TransToText | 真香！！！🤣🤣 | [查看原帖](https://ping4u.cc/deals/x-2131729444490596720) |
-| DreamTo AI、Nano Banana 3、MiniMax H3 Image | 卧槽！生图生视频卷疯了，DreamTo AI 直接把白嫖门槛干穿了 🤯 | [查看原帖](https://ping4u.cc/deals/x-2131720415617978844) |
-| Siestart | ⏳ Siestart 免费生图不用注册、不用绑卡、没有积分，代价只有一个：排队等空闲显卡。 | [查看原帖](https://ping4u.cc/deals/x-2131695080352141432) |
-| CodeGPT | I struck gold&#33;&#33;&#33; 🤣🤣 | [查看原帖](https://ping4u.cc/deals/x-2131694579640565807) |
-| Nero AI Video Upscaler Pro | 🎞 Nero AI Video Upscaler Pro 完整版能免费领一年，老视频、糊视频在 Windows 电脑上就能放大修复。 | [查看原帖](https://ping4u.cc/deals/x-2131672415813935611) |
+| OpenAI、Arena | 最新 GPT-6&#46;3 Astra，今晚 2 点前免费随便聊！😱 | [查看原帖](https://ping4u.cc/deals/x-2134991269050937603) |
+| 千问办公 | 千问办公桌面端个人基础版会员能免费领 1 个月，新用户下客户端登录就能拿 | [查看原帖](https://ping4u.cc/deals/x-2134922134497755464) |
+| Stencil、Muse Glimmer | omp 团队那个终端 tern，之前还在闭测排队，现在直接开源了，MIT 协议，一行命令就能装，macOS、Linux、Windows 都有。 | [查看原帖](https://ping4u.cc/deals/x-2134921041982152920) |
+| Bitdefender | 官方假日试用页（90天免费、免绑卡、不限量VPN） | [查看原帖](https://ping4u.cc/deals/x-2134917357848191070) |
+| Bitdefender | Bitdefender Premium 免费试 90 天，免绑卡，还带不限量 VPN，这个可以领。 | [查看原帖](https://ping4u.cc/deals/x-2134917178054910430) |
+| Sequenzy | Sequenzy 免费版每月 2,500 封邮件，不限联系人、不限发信域名、无每日上限，免绑卡，我核了官网定价页。 | [查看原帖](https://ping4u.cc/deals/x-2134891150431728086) |
+| ChatGPT Business、ElevenLabs、AWS、Higgsfield、Notion、Make、Gamma、HubSpot、Google、LinkedIn | 🚨 GPT Business 年付买一送一！！！还能白嫖价值 3588 美元的 ElevenLabs 年费会员，外加 5000 美元 AWS 云额度！ | [查看原帖](https://ping4u.cc/deals/x-2134871982600835441) |
+| Panawe | 🎧 刚用 Panawe 把一首 4 分钟的歌转成了文字。 | [查看原帖](https://ping4u.cc/deals/x-2134621721613472075) |
+| Grok Bot | 🚨 圣诞羊毛来了！Grok Bot 可以免费白嫖 14 天！ | [查看原帖](https://ping4u.cc/deals/x-2134486918448414859) |
 
 [查看更多AI 编程与工具原帖](https://ping4u.cc/deals?tag=product%3Aai_tools) · [全部分类](README.md)
 
 [ChatGPT](brands/chatgpt.md) · [Claude](brands/claude.md) · [Gemini](brands/gemini.md) · [Cursor](brands/cursor.md) · [AI API 渠道比价](../ai-pricing/README.md)
 
-内容更新：2026-12-13 UTC
+内容更新：2026-12-22 UTC

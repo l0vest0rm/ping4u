@@ -17,11 +17,11 @@
 ## 二、大模型 API 中转站倍率区间摘要
 
 <!-- AUTO-PRICING:START -->
-本期收录 43 个公开核验渠道。倍率为渠道代表分组的模型倍率（保留两位小数），不代表对服务质量或可用性的保证；“—”表示未公布数值。
+本期收录 43 个公开核验渠道。倍率为渠道代表分组的模型倍率，不代表对服务质量或可用性的保证；“—”表示未公布数值。
 
 | 模型系列 | 收录渠道数 | 有数值报价 | 代表分组倍率区间 | 官网实时筛选 |
-|---|---:|---:|---|---|
-| [ChatGPT](chatgpt.md) | 43 | 43 | `0.02×` – `2.50×` | [ChatGPT 实时比价](https://ping4u.cc/api-transit?family=chatgpt) |
+| --- | --- | --- | --- | --- |
+| [ChatGPT](chatgpt.md) | 43 | 43 | `0.02×` – `2.50×` | [ChatGPT 实时比价](https://ping4u.cc/api-transit?family=gpt) |
 | [Claude](claude.md) | 39 | 39 | `0.08×` – `4.70×` | [Claude 实时比价](https://ping4u.cc/api-transit?family=claude) |
 | [Gemini](gemini.md) | 29 | 29 | `0.10×` – `3.23×` | [Gemini 实时比价](https://ping4u.cc/api-transit?family=gemini) |
 | [DeepSeek](deepseek.md) | 36 | 36 | `0.06×` – `8.00×` | [DeepSeek 实时比价](https://ping4u.cc/api-transit?family=deepseek) |
@@ -29,8 +29,8 @@
 | [GLM](glm.md) | 30 | 30 | `0.07×` – `3.47×` | [GLM 实时比价](https://ping4u.cc/api-transit?family=glm) |
 | [Kimi](kimi.md) | 27 | 27 | `0.05×` – `3.25×` | [Kimi 实时比价](https://ping4u.cc/api-transit?family=kimi) |
 | [Qwen](qwen.md) | 15 | 15 | `0.40×` – `5.00×` | [Qwen 实时比价](https://ping4u.cc/api-transit?family=qwen) |
-| [图片生成](others.md) | 33 | 11 | `0.07×` – `37.50×` | [图片模型比价](https://ping4u.cc/api-transit) |
-| [视频生成](others.md) | 17 | 9 | `0.14×` – `236.25×` | [视频模型比价](https://ping4u.cc/api-transit) |
+| [图片生成](others.md) | 33 | 11 | `0.07×` – `37.50×` | [图片生成 实时比价](https://ping4u.cc/api-transit?family=image) |
+| [视频生成](others.md) | 17 | 9 | `0.14×` – `236.25×` | [视频生成 实时比价](https://ping4u.cc/api-transit?family=video) |
 <!-- AUTO-PRICING:END -->
 
 [全部渠道列表](providers.md) · [官网实时比价](https://ping4u.cc/api-transit) · [羊毛与优惠](../deals/README.md) · [支付避坑](../antiban/payment-bin-avs.md) · [在线 IP 检测](https://ping4u.cc/ip)

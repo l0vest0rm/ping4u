@@ -1,0 +1,36 @@
+name: 提报新算力羊毛 / 失效线索
+description: 分享新的海外 AI 免费额度、限时订阅优惠，或反馈已过期/限新号线索
+title: "[Deals] "
+labels: ["deals"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 提报类型
+      options:
+        - 新发现免费额度 / 限时优惠
+        - 现有线索已失效 / 活动结束
+        - 补充隐藏门槛（限新号 / 限地区 / 需绑卡）
+    validations:
+      required: true
+  - type: input
+    id: brand
+    attributes:
+      label: 涉及品牌或平台
+      placeholder: 例如：Claude / ChatGPT / Gemini / Cursor / 云算力
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: 官方活动页或公开原帖链接
+      placeholder: https://...
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 核心信息与限制条件
+      description: 请注明有效期、地区限制、是否限新号、是否需要海外卡等
+    validations:
+      required: true

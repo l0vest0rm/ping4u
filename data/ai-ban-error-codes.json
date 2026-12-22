@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-22",
+  "source": "https://ping4u.cc/article/browse/questions",
+  "license": "CC-BY-4.0",
+  "entries": [
+    {
+      "id": "claude-tos-violation",
+      "patterns": ["403 TOS_VIOLATION", "Your account has been disabled"],
+      "platforms": ["Claude", "Claude Code"],
+      "likelyCauses": [
+        "High-abuse shared proxy IP or datacenter ASN",
+        "IPv6 Happy Eyeballs leak exiting from an unsupported region",
+        "Frequent cross-country IP switching or multi-user account sharing"
+      ],
+      "immediateAction": "Stop logging other accounts on the same node immediately; preserve billing receipts and last normal timestamp; evaluate appeal checklist.",
+      "guideUrl": "https://ping4u.cc/article/claude-account-appeal"
+    },
+    {
+      "id": "openai-account-disabled",
+      "patterns": ["account_disabled", "account_deactivated"],
+      "platforms": ["ChatGPT", "OpenAI API"],
+      "likelyCauses": [
+        "Fraudulent/chargeback third-party recharge or stolen card top-up",
+        "Shared Team workspace cascade ban",
+        "Prolonged access from unsupported regions or automated abuse"
+      ],
+      "immediateAction": "Audit whether recent recharge or shared Team seats were used; isolate clean payment and network environment before creating or appealing accounts.",
+      "guideUrl": "https://ping4u.cc/article/chatgpt-cheap-region-team-risk"
+    },
+    {
+      "id": "phone-verification-blocked",
+      "patterns": ["phone_suspended", "Unable to send verification code"],
+      "platforms": ["Claude", "ChatGPT"],
+      "likelyCauses": [
+        "Blacklisted disposable SMS number pool",
+        "Same phone number bound across multiple accounts",
+        "Strong mismatch between phone country and exit IP country"
+      ],
+      "immediateAction": "Stop retrying SMS codes immediately to avoid escalating risk score; verify phone origin and region alignment.",
+      "guideUrl": "https://ping4u.cc/article/wiki-02-register-region-kyc"
+    },
+    {
+      "id": "region-not-supported-1020",
+      "patterns": ["Region not supported", "Unable to load site", "Cloudflare 1020"],
+      "platforms": ["Claude", "ChatGPT", "Gemini", "Grok"],
+      "likelyCauses": [
+        "Auth or API subdomains missed by proxy split-tunnel rules",
+        "IPv6 bypassing proxy directly to target service",
+        "Exit node located in an unsupported jurisdiction"
+      ],
+      "immediateAction": "Run ping4u.cc/check.sh and ping4u.cc/ip to compare IPv4/IPv6 /cdn-cgi/trace countries and apply ai-core split-tunnel rules.",
+      "guideUrl": "https://ping4u.cc/article/ai-region-not-supported-split-tunneling-ip-guide"
+    },
+    {
+      "id": "stripe-card-declined",
+      "patterns": ["card_declined", "do_not_honor", "Your card has been declined"],
+      "platforms": ["Claude", "ChatGPT", "Cursor"],
+      "likelyCauses": [
+        "Virtual card BIN flagged by Stripe risk rules",
+        "AVS billing address country mismatches current exit IP",
+        "Insufficient pre-authorization balance or rapid repeated retries"
+      ],
+      "immediateAction": "Pause all payment retries for at least 24 hours; verify issuer authorization logs, AVS country, and enable ai-billing-strict rules during checkout.",
+      "guideUrl": "https://ping4u.cc/article/wiki-09-suspension-appeal"
+    },
+    {
+      "id": "chatgpt-silent-downgrade",
+      "patterns": ["rate limit", "PoW slow", "model downgrade"],
+      "platforms": ["ChatGPT"],
+      "likelyCauses": [
+        "Shared datacenter IP triggering silent risk degradation",
+        "Browser WebRTC/DNS mismatch or modified fingerprint",
+        "Quota window or concurrency limit reached"
+      ],
+      "immediateAction": "Check exit ASN reputation and WebRTC/DNS leaks on ping4u.cc/ip before switching to a lower-contention stable node.",
+      "guideUrl": "https://ping4u.cc/article/chatgpt-rate-limit-downgrade-fix-2026"
+    },
+    {
+      "id": "subscription-plus-missing",
+      "patterns": ["Plus missing", "charged but not active"],
+      "platforms": ["ChatGPT", "Claude"],
+      "likelyCauses": [
+        "App Store / Google Play receipt sync delay",
+        "Signed into Google OAuth vs Email+Password separate accounts",
+        "Payment auto-reversed by issuer"
+      ],
+      "immediateAction": "Verify exact email sign-in method and bank/store receipt status before initiating a second payment.",
+      "guideUrl": "https://ping4u.cc/article/chatgpt-plus-missing"
+    },
+    {
+      "id": "claude-code-cli-login-mismatch",
+      "patterns": ["Claude Code login failed", "OAuth callback failed", "quota anomaly"],
+      "platforms": ["Claude Code", "Codex"],
+      "likelyCauses": [
+        "Terminal proxy environment differs from browser exit node",
+        "Localhost OAuth callback intercepted by proxy rule",
+        "Plan usage window exhausted"
+      ],
+      "immediateAction": "Compare terminal egress (ping4u-check / check.sh) with browser egress (ping4u.cc/ip) and ensure localhost/127.0.0.1 is in NO_PROXY.",
+      "guideUrl": "https://ping4u.cc/article/claude-code-subscription-login"
+    }
+  ]
+}
