@@ -1,28 +1,42 @@
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ping4u-logo-dark.svg"><img src="assets/ping4u-logo.svg" alt="Ping4U" width="148"></picture></p>
 
-# Ping4U — 海外 AI 订阅比价、API 中转站行情、免费算力羊毛与多 Agent 工作台
+# Ping4U
 
-[![MIT License](https://img.shields.io/badge/Code_License-MIT-2EA043?style=flat-square)](LICENSE) [![Data CC-BY-4.0](https://img.shields.io/badge/Docs_%26_Data-CC--BY--4.0-0EA5E9?style=flat-square)](data/LICENSE) [![API Transit](https://img.shields.io/badge/API_比价-43_家公开核验渠道-2563EB?style=flat-square)](https://ping4u.cc/api-transit) [![Rust + GPUI](https://img.shields.io/badge/Desktop-Rust_%2B_GPUI-DEA584?style=flat-square)](#五ping4u-desktoprust--gpui-多-agent-本地工作台)
+**面向开发者的开源 AI 订阅透明比价、API 中转倍率监测、IP 纯净度体检与报错防封工具箱**（配套跨端多 Agent 本地工作台 **Ping4U Desktop / R2D Code**）。
 
-[官网 ping4u.cc](https://ping4u.cc/) · [API 中转实时比价](https://ping4u.cc/api-transit) · [订阅行情市场](https://ping4u.cc/market) · [全球官方订阅价](https://ping4u.cc/market/official-prices) · [每日 AI 羊毛](https://ping4u.cc/deals) · [在线 IP 体检](https://ping4u.cc/ip) · [下载客户端](https://ping4u.cc/downloads) · [English](README.en.md)
+[![MIT License](https://img.shields.io/badge/Code_License-MIT-2EA043?style=flat-square)](LICENSE) [![Data CC-BY-4.0](https://img.shields.io/badge/Docs_%26_Data-CC--BY--4.0-0EA5E9?style=flat-square)](data/LICENSE) [![T0 Recommended](https://img.shields.io/badge/awesome--ai--relay--and--cards-T0_%232_%7C_中立风控第一_88%2F100-F59E0B?style=flat-square)](https://github.com/waw666waw666/awesome-ai-relay-and-cards) [![API Transit](https://img.shields.io/badge/API_中转监测-43_家公开核验-2563EB?style=flat-square)](https://ping4u.cc/api-transit) [![Rust + GPUI](https://img.shields.io/badge/Desktop-Rust_%2B_GPUI-DEA584?style=flat-square)](#五多-agent-本地工作台ping4u-desktop--r2d-code)
 
-> **中立口径说明**：比价排序与环境风险评分不受商业赞助干预；官网 `/ip` 页面底部的第三方推广链接均独立分区并显式标注 `rel="sponsored"`，与检测结果无关。详见[透明化与隐私自查说明](ip-check/transparency.md)。
+> 🏆 **第三方中立背书**：入选 [awesome-ai-relay-and-cards](https://github.com/waw666waw666/awesome-ai-relay-and-cards) **T0 推荐（#2，中立风控分全榜第一 88/100）**。比价排序与风险评分不受商业赞助干预，不直接售卖、不收款；`/ip` 页底部推广位独立分区并显式标注 `rel="sponsored"`，详见[透明化与隐私自查说明](ip-check/transparency.md)。
+
+[官网 ping4u.cc](https://ping4u.cc/) · [API 中转实时监测](https://ping4u.cc/api-transit) · [全球官方订阅价](https://ping4u.cc/market/official-prices) · [订阅透明比价](https://ping4u.cc/market) · [在线 IP 体检](https://ping4u.cc/ip) · [报错防封速查](https://ping4u.cc/errors) · [下载客户端](https://ping4u.cc/downloads) · [English](README.en.md)
 
 ---
 
-## 核心比价实测结论（2026-12 样本）
+## 核心界面预览
 
-在挑海外 AI 订阅和 API 中转站前，先看我们持续巡检里最值钱的 3 组实测口径：
+**主比价表 — 43 家 API 中转倍率、Prompt Cache 命中率与实时测速**（顶栏一键切换[全球官方订阅价](https://ping4u.cc/market/official-prices)与[订阅透明比价](https://ping4u.cc/market)）
 
-- **第三方低价订阅别只看标牌价**：抽样统计市面上低价 AI 订阅报价中，**38.4%** 绑定“限新号 / 首月半价资格”（老号直接续费会翻车），支付通道手续费平均把实付拉高 **12.2%**，比价必须看含手续费的全包价（All-in Price）。
+[![Ping4U 主比价表：API 中转倍率、Prompt Cache 命中与实时延迟监测](assets/screenshot-pricing-workbench.png)](https://ping4u.cc/api-transit)
+
+**IP 纯净度体检与风控排障 — AI 多路分流出口、WebRTC/DNS 泄露告警与纯净度评分**（[在线 IP 体检](https://ping4u.cc/ip) · [58 条高频报错速查](https://ping4u.cc/errors)）
+
+[![Ping4U IP 纯净度体检工作台：Claude 出口风控告警、纯净度评分与代理安全检测](assets/screenshot-ip-purity-check.png)](https://ping4u.cc/ip)
+
+---
+
+## 核心实测结论（2026-12 样本）
+
+在挑选海外 AI 订阅、API 中转站或排查开发环境风控前，先看持续巡检里最关键的 3 组实测口径：
+
+- **低价订阅必须按全包价核验**：抽样统计市面上第三方低价 AI 订阅报价中，**38.4%** 绑定“限新号 / 首月半价资格”（老号直接续费会翻车），支付通道手续费平均把实付拉高 **12.2%**，比价必须看含手续费的全包价（All-in Price）。
 - **API 中转站倍率差幅最高达 58 倍**：监测的 **43 家**公开核验渠道中，Claude 代表分组倍率横跨 **`0.08×` – `4.70×`**；但低价无状态轮询切号会打穿 **Prompt Cache**，把 Claude Code / Codex 长上下文会话的实际成本放大 **3–5 倍**。
-- **跨区官方订阅价对比**：190+ 国家/地区原币与人民币/美元实时换算请直接在官网筛选 👉 **[全球官方订阅价对比](https://ping4u.cc/market/official-prices)**。
+- **跨区官方订阅基准价对比**：覆盖 190+ 国家/地区官网直购、iOS App Store 与 Google Play 原币及人民币/美元实时换算 👉 **[全球官方订阅价对比](https://ping4u.cc/market/official-prices)**。
 
 ---
 
-## 一、主流 AI 订阅比价行情（第三方渠道聚合参考）
+## 一、AI 订阅透明比价（官方跨区基准 + 第三方渠道参考）
 
-以下为当前仓库内按规格档位聚合的第三方渠道参考区间（第三方报价不代表官方定价，购买前请核对老号直充/新号资格/售后周期），完整 2,900+ 在售通道与历史底价走势见 [ping4u.cc/market](https://ping4u.cc/market)：
+选型建议先核对 [190+ 国家/地区官方基准价](https://ping4u.cc/market/official-prices)，再对照第三方渠道的含手续费全包价、老号直充条件与售后周期（第三方报价不代表官方定价；本平台不直接售卖、不收款）。完整在售通道与历史价格走势见 [ping4u.cc/market](https://ping4u.cc/market)：
 
 | 品牌 | 热门订阅档位（样本区间参考） | 本仓详表与避坑 | 官网实时筛选 |
 |---|---|---|---|
@@ -70,16 +84,17 @@
 
 ---
 
-## 四、配套防封与 IP 体检工具（开源只读）
+## 四、配套防封、报错速查与 IP 纯净度体检工具（开源只读）
 
-买好订阅或中转后，如果遇到 `Region not supported`、`403 TOS_VIOLATION`、降智或终端 CLI 与浏览器出口不一致，直接用这组配套工具排查：
+配置开发环境或使用订阅 / API 中转时，如果遇到 `Region not supported`、`403 TOS_VIOLATION`、`429` 限流降智或终端 CLI 与浏览器出口不一致，直接用这组只读工具排查：
 
 | 工具 / 文档 | 解决什么问题 | 入口 |
 |---|---|---|
 | **在线浏览器 IP 体检** | 测 WebRTC/DNS 泄漏、住宅 vs 机房属性、Claude/ChatGPT/Grok 多路分流出口与 43 家中转本地 RTT | [ping4u.cc/ip](https://ping4u.cc/ip) · [零日志架构自查](ip-check/transparency.md) |
+| **报错码与日志速查库** | 覆盖 ChatGPT / Codex / Claude Code / Gemini / Antigravity / 中转站 58 条高频真实报错，纯前端本地匹配不上传日志 | [在线速查 ping4u.cc/errors](https://ping4u.cc/errors) · [报错矩阵](antiban/error-codes.md) · [JSON 字典](data/ai-ban-error-codes.json) |
 | **终端一键只读自检** | 排查代理环境变量、双栈 IPv6 Happy Eyeballs 泄漏与 `/cdn-cgi/trace` 真实落点（不改本机配置） | [Shell 脚本](scripts/check_ai_network.sh) · [Windows/macOS Rust CLI](cli/README.md) |
 | **双档分流规则集** | `ai-core`（常驻零误杀）与 `ai-billing-strict`（绑卡按需），同时提供 Clash (`behavior: classical`) 与 Surge 格式 | [ai-core.yaml](rules/ai-core.yaml) · [ai-core.list](rules/ai-core.list) · [规则说明](data/ai-split-tunnel-domains.json) |
-| **防封 Runbook & Skill** | `403`/封号/Stripe 拒付报错速查矩阵、申诉清单，以及给 Claude Code / Codex 用的只读预检 Skill | [报错速查](antiban/error-codes.md) · [支付避坑](antiban/payment-bin-avs.md) · [Agent Skill](skills/ping4u-network-preflight/SKILL.md) |
+| **防封 Runbook & Agent Skill** | Stripe 拒付 / BIN AVS 避坑、申诉清单，以及给 Claude Code / Codex 用的只读网络预检 Skill | [支付避坑](antiban/payment-bin-avs.md) · [申诉清单](antiban/appeal-checklist.md) · [Agent Skill](skills/ping4u-network-preflight/SKILL.md) |
 
 > **快速在终端跑一次只读网络自检**：
 > ```bash
@@ -92,9 +107,9 @@
 
 ---
 
-## 五、Ping4U Desktop（Rust + GPUI 多 Agent 本地工作台）
+## 五、多 Agent 本地工作台：Ping4U Desktop / R2D Code
 
-除比价与防封工具外，我们也维护免费的跨端多 Agent 工作台 **Ping4U Desktop**（桌面端基于 **Rust + GPUI** 原生渲染，支持配对 iOS / Android 手机通过加密 **WebRTC DTLS + Ed25519 签名信令**远程续接）：
+除比价监测与防封体检工具箱外，我们也维护免费的跨端多 Agent 本地工作台 **Ping4U Desktop（R2D Code）**（桌面端基于 **Rust + GPUI** 原生渲染，支持配对 iOS / Android 手机通过加密 **WebRTC DTLS + Ed25519 签名信令**远程续接）：
 
 - **在一个工作区管理 6 大本地 Agent**：支持 Claude Code、Codex、OpenCode、Pi、WorkBuddy、DeepSeek Harness，直接复用本机官方 CLI/App 原生配置、登录态、MCP 与代理环境，不创建私有副本。
 - **离开电脑也能用手机追问、跑终端或控桌面**：代码文件与进程留在你自己的 macOS / Windows 电脑上，手机终端输入与远程桌面按设备独立授权。

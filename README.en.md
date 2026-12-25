@@ -1,12 +1,26 @@
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ping4u-logo-dark.svg"><img src="assets/ping4u-logo.svg" alt="Ping4U" width="148"></picture></p>
 
-# Ping4U — AI API Pricing, Anti-Ban Network Diagnostics & Rust + GPUI Multi-Agent Workspace
+# Ping4U
 
-[![MIT License](https://img.shields.io/badge/Code_License-MIT-2EA043?style=flat-square)](LICENSE) [![Data CC-BY-4.0](https://img.shields.io/badge/Docs_%26_Data-CC--BY--4.0-0EA5E9?style=flat-square)](data/LICENSE) [![Rust + GPUI](https://img.shields.io/badge/Desktop-Rust_%2B_GPUI-DEA584?style=flat-square)](#ping4u-desktop-rust--gpui-multi-agent-workspace) [![Online IP Check](https://img.shields.io/badge/Online_Tool-IP_Purity_Check-2563EB?style=flat-square)](https://ping4u.cc/ip)
+**Open-source AI subscription transparent pricing, API relay multiplier & Prompt Cache monitoring, IP purity diagnostics, and anti-ban error lookup toolkit for developers** (paired with the cross-device **Ping4U Desktop / R2D Code** multi-agent workspace).
 
-[Website](https://ping4u.cc/) · [Live API Transit Pricing](https://ping4u.cc/api-transit) · [Browser IP Check](https://ping4u.cc/ip) · [Deals Feed](https://ping4u.cc/deals) · [Downloads](https://ping4u.cc/downloads) · [中文主页](README.md)
+[![MIT License](https://img.shields.io/badge/Code_License-MIT-2EA043?style=flat-square)](LICENSE) [![Data CC-BY-4.0](https://img.shields.io/badge/Docs_%26_Data-CC--BY--4.0-0EA5E9?style=flat-square)](data/LICENSE) [![T0 Recommended](https://img.shields.io/badge/awesome--ai--relay--and--cards-T0_%232_%7C_Neutrality_%231_88%2F100-F59E0B?style=flat-square)](https://github.com/waw666waw666/awesome-ai-relay-and-cards) [![API Relays](https://img.shields.io/badge/API_Relays-43_Verified-2563EB?style=flat-square)](https://ping4u.cc/api-transit) [![Rust + GPUI](https://img.shields.io/badge/Desktop-Rust_%2B_GPUI-DEA584?style=flat-square)](#ping4u-desktop--r2d-code-rust--gpui-multi-agent-workspace)
 
-> **Neutrality & disclosure:** Pricing rankings and IP/risk evaluations are not influenced by paid placements. Third-party affiliate links at the bottom of `/ip` are visually separated, tagged `rel="sponsored"`, and independent of check results. See [Transparency & Self-Audit](ip-check/transparency.md).
+> 🏆 **Independent Recognition:** Listed in [awesome-ai-relay-and-cards](https://github.com/waw666waw666/awesome-ai-relay-and-cards) as **T0 Recommended (#2 overall, #1 Neutrality & Risk-Control Score: 88/100)**. Pricing rankings and risk scores are not influenced by paid placements; we do not sell accounts or process payments, and affiliate links at the bottom of `/ip` are visually separated and tagged `rel="sponsored"`. See [Transparency & Self-Audit](ip-check/transparency.md).
+
+[Website](https://ping4u.cc/) · [API Relay Pricing](https://ping4u.cc/api-transit) · [Global Official Prices](https://ping4u.cc/market/official-prices) · [Browser IP Check](https://ping4u.cc/ip) · [Error Code Lookup](https://ping4u.cc/errors) · [Downloads](https://ping4u.cc/downloads) · [中文主页](README.md)
+
+---
+
+## Visual Overview
+
+**API Relay Multiplier, Prompt Cache Hit Rate & Live Latency Comparison** ([Live Workbench](https://ping4u.cc/api-transit) · [190+ Regions Official Prices](https://ping4u.cc/market/official-prices))
+
+[![Ping4U API Relay Pricing, Prompt Cache & Latency Comparison](assets/screenshot-pricing-workbench.png)](https://ping4u.cc/api-transit)
+
+**Multi-Egress AI IP Purity, WebRTC/DNS Leak Diagnostics & Risk Audit** ([Online IP Check](https://ping4u.cc/ip) · [58 Verified Error Codes](https://ping4u.cc/errors))
+
+[![Ping4U IP Purity & Split-Tunnel Risk Diagnostics Workbench](assets/screenshot-ip-purity-check.png)](https://ping4u.cc/ip)
 
 ---
 
@@ -45,14 +59,14 @@ ping4u-check --json
 - **Two-tier split-tunnel rules** generated from [data/ai-split-tunnel-domains.json](data/ai-split-tunnel-domains.json):
   - Always-on core AI domains (zero collateral interception of normal Stripe/Cloudflare/X traffic): [rules/ai-core.list](rules/ai-core.list) · [rules/ai-core.yaml](rules/ai-core.yaml) (use `behavior: classical` in Clash).
   - On-demand billing & verification tier (enable only while adding cards or appealing): [rules/ai-billing-strict.list](rules/ai-billing-strict.list) · [rules/ai-billing-strict.yaml](rules/ai-billing-strict.yaml).
-- **Structured error-code dictionary:** [data/ai-ban-error-codes.json](data/ai-ban-error-codes.json) · [antiban/error-codes.md](antiban/error-codes.md).
+- **Structured error-code dictionary (58 real-world errors):** [Online Lookup (`ping4u.cc/errors`)](https://ping4u.cc/errors) · [data/ai-ban-error-codes.json](data/ai-ban-error-codes.json) · [antiban/error-codes.md](antiban/error-codes.md).
 - **Coding-agent preflight skill:** [skills/ping4u-network-preflight/SKILL.md](skills/ping4u-network-preflight/SKILL.md).
 
 For browser-side WebRTC, DNS, and multi-egress checks (backed by zero-log `ip4/ip6.ping4u.cc` Nginx reflection probes with `access_log off`), visit **[https://ping4u.cc/ip](https://ping4u.cc/ip)**.
 
 ---
 
-## Ping4U Desktop (Rust + GPUI Multi-Agent Workspace)
+## Ping4U Desktop / R2D Code (Rust + GPUI Multi-Agent Workspace)
 
 Run coding agents, terminals, and per-device authorized remote desktop on your macOS or Windows computer, and continue sessions from your iOS / Android phone over encrypted WebRTC DTLS + Ed25519 signed signaling.
 
