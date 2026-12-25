@@ -12,15 +12,24 @@
 
 ---
 
-## 核心界面预览
+## 官网首页总览
 
-**主比价表 — 43 家 API 中转倍率、Prompt Cache 命中率与实时测速**（顶栏一键切换[全球官方订阅价](https://ping4u.cc/market/official-prices)与[订阅透明比价](https://ping4u.cc/market)）
+[![Ping4U 官网首页：AI 订阅实时行情、官方低价区与含费全包价对比、多路 AI 分流出口与 58 条高频报错速查](assets/screenshot-homepage.png)](https://ping4u.cc/)
 
-[![Ping4U 主比价表：API 中转倍率、Prompt Cache 命中与实时延迟监测](assets/screenshot-pricing-workbench.png)](https://ping4u.cc/api-transit)
+<details>
+<summary>展开查看子工作台截图：43 家 API 中转倍率与缓存监测 · 深度 IP 纯净度体检</summary>
 
-**IP 纯净度体检与风控排障 — AI 多路分流出口、WebRTC/DNS 泄露告警与纯净度评分**（[在线 IP 体检](https://ping4u.cc/ip) · [58 条高频报错速查](https://ping4u.cc/errors)）
+<br>
 
-[![Ping4U IP 纯净度体检工作台：Claude 出口风控告警、纯净度评分与代理安全检测](assets/screenshot-ip-purity-check.png)](https://ping4u.cc/ip)
+**API 中转站倍率、Prompt Cache 命中率与实时测速**（[ping4u.cc/api-transit](https://ping4u.cc/api-transit)）
+
+[![Ping4U API 中转倍率、Prompt Cache 命中与实时延迟监测](assets/screenshot-pricing-workbench.png)](https://ping4u.cc/api-transit)
+
+**深度 IP 纯净度体检 — AI 多路分流出口、WebRTC/DNS 泄露告警与纯净度评分**（[ping4u.cc/ip](https://ping4u.cc/ip)）
+
+[![Ping4U IP 纯净度体检工作台](assets/screenshot-ip-purity-check.png)](https://ping4u.cc/ip)
+
+</details>
 
 ---
 

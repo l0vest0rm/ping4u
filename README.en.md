@@ -12,15 +12,24 @@
 
 ---
 
-## Visual Overview
+## Homepage Overview
 
-**API Relay Multiplier, Prompt Cache Hit Rate & Live Latency Comparison** ([Live Workbench](https://ping4u.cc/api-transit) · [190+ Regions Official Prices](https://ping4u.cc/market/official-prices))
+[![Ping4U Homepage: Live AI Subscription Pricing Trend, Official Low-Price Region vs. All-in Channel Comparison, Multi-Egress IP Check & 58 Error Lookup](assets/screenshot-homepage.png)](https://ping4u.cc/)
+
+<details>
+<summary>Expand sub-workbench screenshots: 43-Relay API Multiplier & Prompt Cache Monitor · Deep IP Purity Diagnostics</summary>
+
+<br>
+
+**API Relay Multiplier, Prompt Cache Hit Rate & Live Latency Comparison** ([ping4u.cc/api-transit](https://ping4u.cc/api-transit))
 
 [![Ping4U API Relay Pricing, Prompt Cache & Latency Comparison](assets/screenshot-pricing-workbench.png)](https://ping4u.cc/api-transit)
 
-**Multi-Egress AI IP Purity, WebRTC/DNS Leak Diagnostics & Risk Audit** ([Online IP Check](https://ping4u.cc/ip) · [58 Verified Error Codes](https://ping4u.cc/errors))
+**Multi-Egress AI IP Purity, WebRTC/DNS Leak Diagnostics & Risk Audit** ([ping4u.cc/ip](https://ping4u.cc/ip))
 
 [![Ping4U IP Purity & Split-Tunnel Risk Diagnostics Workbench](assets/screenshot-ip-purity-check.png)](https://ping4u.cc/ip)
+
+</details>
 
 ---
 
